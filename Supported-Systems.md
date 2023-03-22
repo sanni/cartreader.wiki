@@ -1,0 +1,53 @@
+#### Supported* Systems:    
+   
+| System                                               | ROM                      | Save       | Notes                                                                                                                                       |
+|------------------------------------------------------|--------------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| NES, Famicom, Family Basic                           | Read                     | Read/Write | Supports Mapper 30/NESmaker and flashes INL NM30 boards                                                                                     |
+| SNES                                                 | Read                     | Read/Write | Supported cartridge types: LoRom, HiRom, ExHiRom, DSP, SuperFX, SuperFX2, SDD1, CX4, SPC7110, SA1 (last two chips need Clock Generator)     |
+| SNES Satellaview 8M Memory packs                     | Read/Write               | N/A        | BS-X cartridge and Clock Generator needed                                                                                                   |
+| Nintendo Power Super Famicom Memory                  | Read/Write               | Read/Write | Needs Clock Generator                                                                                                                       |
+| Chinese or custom-made SNES repros                   | Read/Write               | Read/Write | Supported Flashroms: AM29F016B/D, AM29F032B, MBM29F033C, MX29F1601, MX29F1610, MX29L3211, MX29LV160, MX29LV320, S29GL032M, MBM29F800BA, AM29F800BB, LH28F016SUT, AM29F400AB, E28FXXXJ3A, AM29LV033C  |
+| N64                                                  | Read                     | Read/Write | Supported save types: 4K/16K Eeprom, Sram, Flashram. Eeprom needs Adafruit Clockgen. Proto carts are not supported.                         |
+| N64 Controller Paks                                  | N/A                      | Read/Write | Also can test a N64 controller's buttons and thumbstick                                                                                     |
+| Chinese N64 repros                                   | Read/Write               | Read/Write | Supported Flashroms: S29GL type                                                                                                             |
+| N64 Gamesharks                                       | Read/Write               | N/A        | Can be used to unbrick or update to newer version                                                                                           |
+| Game Boy (Color)                                     | Read                     | Read/Write |                                                                                                                                             |
+| Nintendo Power Game Boy Memory                       | Read/Write               | Read/Write |                                                                                                                                             |
+| Custom-made Game Boy (Color) flashcarts              | Read/Write               | Read/Write | Supported Flashroms: AM29F016, AM29F032, MBM29F033 flashrom                                                                                 |
+| EMS GB Smart 32M flash carts                         | Read/Write               | Read/Write |                                                                                                                                             |
+| Gameboy Camera Flashcart                             | Read/Write               | Read/Write | [Flashcart made by HDR](https://github.com/HDR/Gameboy-Camera-Flashcart)                                                                                             |
+| Game Boy Advance                                     | Read                     | Read/Write | Supported save types: 4K Eeprom, 64K Eeprom, Sram/Fram, 512K flash, 1M flash                                                                |
+| Chinese GBA repros                                   | Read/Write               | Read/Write | Supported Flashroms: i4000L0YBQ0, i4400L0ZDQ0, MX29GL128E, MSP55LV128, PC28F256M29, M29W128GH                                               |
+| Sega Mega Drive                                      | Read                     | Read/Write | Supported save types: Sram/Fram, Eeprom                                                                                                     |
+| Sega Master System                                   | Read                     | Read/Write |                                                                                                                                             |
+
+
+#### Through adapters:     
+
+| System                     | ROM  | Save | Notes                                                                                                                                                                                                                               |
+|----------------------------|------|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Virtual Boy                | Read | Read/Write | Using custom adapter                                                                                                                                                                                                                |
+| Sega Game Gear             | Read | Read/Write | Using Retrode/custom or Retron 5 3-in-1 adapter                                                                                                                                                                                                    |
+| Sega Mark III              | Read | Read/Write     | Using Raphnet Mark III adapter                                                                                                                                                                                                     |
+| Sega SG-1000               | Read |      | Using Raphnet Mark III adapter                                                                                                                                                                                                               |
+| Sega Cards                 | Read |      | Using Card Catcher and Raphnet Mark III adapter or Retron 5 3-in-1                                                                                                                   |
+| PC engine/TG16 cartridges  | Read | Read/Write     | Using Retrode or custom adapter                                                                                                                                                                                                     |
+| WonderSwan                 | Read | Read/Write     | Using custom adapter                                                                                                                                                                                                                |
+| NeoGeo Pocket              | Read |      | Using custom adapter                                                                                                                                                                                                                |
+| Intellivision              | Read |      | Using custom adapter                                                                                                                                                                                                                |
+| ColecoVision               | Read |      | Using custom adapter                                                                                                                                                                                                                |
+| Benesse Pocket Challenge W | Read | Read/Write     | Using custom adapter                                                                                                                                                                                                                |
+| Watara Supervision         | Read |      | Using custom adapter                                                                                                                                                                                                                |
+| Atari 2600                 | Read |      | Using custom adapter                                                                                                                                                                                                                |
+| Emerson Arcadia 2001       | Read |      | Using custom adapter                                                                                                                                                                                                                |
+| Fairchild Channel F        | Read |      | Using custom adapter                                                                                                                                                                                                                |
+| Magnavox Odyssey 2         | Read |      | Using custom adapter                                                                                                                                                                                                                |
+| Super A'Can                | Read | Read/Write | Using custom adapter    
+| Super A'Can Flashcart      | Read/Write | Read/Write | Using custom adapter     
+
+
+#### Notes:    
+- Supported* does not mean that it can read all available cartridges.  
+- Custom adapters are created by the community and can be found [here](https://github.com/sanni/cartreader/wiki/List-of-user-created-Adapters).    
+- The custom Mark III adapter follows the design of the [Raphnet Mark III Adapter](https://www.raphnet.net/electronique/markIII_to_smd/index_en.php).    
+- The custom Sega Game Gear adapter follows the design of the [Retrode SMS Plug-in adapter](https://www.retrode.com/plug-in-adapters).    

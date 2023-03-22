@@ -1,0 +1,89 @@
+# Parts list for building a Cart Reader V5   
+
+![image](https://dl.dropboxusercontent.com/s/prw0tqas7rm1spf/hw5_options.jpg?dl=1)   
+
+# Expected parts price for one unit     
+[Picture of Aliexpress order](https://www.dropbox.com/s/63pptoy2fv9ahbl/aliexpress_order.png?dl=0) $94 incl. 19% Tax and Shipping      
+[Picture of JLCPCB order](https://www.dropbox.com/s/dft06rmy16fq73s/jlcpcb_order.jpg?dl=0) $22 for PCBs, $17 for 3d printed frame = $40 incl. 19% Tax and Shipping      
+**Total:** $134
+
+# Warning     
+There is a new Mega 2560 Pro PCB design that does not work with 3.3V anymore. The Cart Reader only turns on at the 5V switch setting. The old design originally created by RobotDyn but cloned by other companies too still works fine. Therefore it is advised to buy a Mega Pro with the old PCB design.
+      
+![image](https://dl.dropboxusercontent.com/s/k553fda1etez7jh/goodvsbad.jpg?dl=1)   
+
+Background: The Cart Reader under-volts the Atmega2560 to 3.3V when dumping GBA/N64 to achieve the proper voltage levels on all data and address pins.  
+The Mega Pros listed here have been confirmed to use the old design that in most cases didn't have an issue running at 3.3V.    
+
+# PCBs:    
+- Download [main_pcb_hw5_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/main_pcb_hw5_gerber.zip) and either the [six_slot_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/six_slot_adapter/six_slot_adapter_gerber.zip) for the 7-slot build or [any single adapter PCB](https://github.com/sanni/cartreader/tree/master/hardware) for the 2-slot build like the [n64_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/n64_adapter/n64_adapter_gerber.zip) and upload them to a [PCB maker](https://github.com/sanni/cartreader/wiki/How-to-order-a-PCB)
+- You don't have to change any of the settings but you can select a color you like.   
+- If you want to dump SNES SA1 carts you will also need the [PIC_adapter PCB](https://github.com/sanni/cartreader/wiki/What-to-order#snescic-optional-for-dumping-snes-carts-with-sa1-chip)     
+
+# 3D print:     
+- Either print the more simple [Main PCB stand](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/Main%20PCB%20Stand%20-%20Right%20N64%20Adapter.stl) or this [Fully Enclosed Shell](https://www.printables.com/model/409926-kytor-industries-fully-enclosed-open-source-cartri)    
+(use FDM printer with PLA, SLA resin doesn't work that good with the heat-set inserts)    
+
+# Modules:    
+- Mega 2560 Pro [Aliexpress](https://www.aliexpress.com/item/32904052177.html) [Reichelt](https://www.reichelt.de/at/de/arduino-kompatibles-mega-2560-pro-board-ard-mega2560-pro-p299355.html?&nbc=1) [Pollin](https://www.pollin.de/p/microcontroller-mega-2560pro-811323)        
+- MKS MINI12864 V3 LCD https://www.aliexpress.com/item/1005002998072234.html     
+- SI5351 clock generator https://www.aliexpress.com/item/4000040035169.html (The clock generator is only needed for N64/SNES/NP/SV)
+     
+# Female pin headers:     
+- two 1x3  
+- one 1x7    
+- one 1x8 
+- two 1x16     
+- two 1x21    
+- one 1x36    
+- one 1x38    
+
+Here you can buy some of them: https://www.aliexpress.com/item/32869391616.html       
+For the rest you need to buy 1x40 2.54mm female headers and then cut them down to size: https://www.aliexpress.com/item/32724478308.html (this listing also includes the male headers for the CIC adapter)     
+     
+# Male pin headers:     
+- two 1x40 2.54mm 20mm long(total length) https://www.aliexpress.com/item/32911455899.html    
+- one 1x8 2.54mm 11mm long(= standard size, for CIC adapter PCB, included in the link for the 1x40 2.54mm female headers above) 
+
+# LCD connector (EXP1, EXP2 on PCB)   
+- two 2x5 2.54mm IDC male box header https://www.aliexpress.com/item/1005001400147026.html   
+- two 2x5 2.54mm IDC female ribbon connectors https://www.aliexpress.com/item/32852909764.html   
+     
+# Cartridge slots:     
+- 50 pin 2.5mm N64 slot https://www.aliexpress.com/item/1005004032161155.html (Attention: some sellers send 2.54mm instead)   
+- 62 pin 2.5mm SNES slot https://www.aliexpress.com/item/1005004030923724.html    
+- GB/GBC/GBA slot https://www.aliexpress.com/item/4000290191316.html     
+- 72 pin 2.5mm NES slot https://www.aliexpress.com/item/32865905959.html (questionable quality with too much grip)    
+- 64 pin 2.54mm Mega Drive slot https://www.aliexpress.com/item/1005001884522039.html (2x32 straight)     
+- 60 pin 2.54mm Famicom slot https://www.aliexpress.com/item/1005001884522039.html (2x30 straight)     
+- 50 pin 2.54mm Master System slot https://www.aliexpress.com/item/1005001884522039.html (2x25 straight)     
+
+# Screws:  
+- 18mm long M2 female-female spacers, 3mm in diameter https://www.aliexpress.com/item/4001271908929.html     
+- 10mm long M2 screws https://www.aliexpress.com/item/32971605141.html    
+- 6mm long M2 screws https://www.aliexpress.com/item/32971605141.html   
+- 1mm thick M2 washers https://www.aliexpress.com/item/33021883302.html     
+- 3mm thick M2 brass inserts https://www.aliexpress.com/item/4000585933306.html     
+     
+# Misc:   
+- N64 controller extension https://www.aliexpress.com/item/32828382501.html or connector https://www.aliexpress.com/item/32844070827.html     
+- two slide switches https://www.aliexpress.com/item/4000218053209.html    
+- SD card (either FAT32 or exFAT formatted)     
+- one 3mm LED (through hole, max 20mA) https://www.aliexpress.com/item/1005003432647675.html   
+- one 1K Ohm resistor (through hole, metal film, 1/4W) for N64 Controller https://www.aliexpress.com/item/1005002670881002.html    
+- one 220 Ohm resistor (through hole, metal film, 1/4W) for the LED https://www.aliexpress.com/item/1005002670881002.html   
+- one 470uF capacitor (through hole, 10V or 16V) https://www.aliexpress.com/item/1005003504132808.html
+- silicone rubber feet (8mm) https://www.aliexpress.com/item/32514500567.html     
+- one male-to-female dupont wire (length doesn't matter, instead of the dupont wire you can also use any other wire, it does not have to be detachable) https://www.aliexpress.com/item/4000812552635.html    
+
+# snesCIC (optional for dumping SNES carts with SA1 chip):     
+- [PIC_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/cic_adapter/PIC_adapter_gerber.zip) PCB (just upload the zip to jlcpcb.com)
+- MICROCHIP PIC12F629-I/P flashed with [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/tree/develop/cic) https://www.buyicnow.com/it.php?i=114 (DIP version, easier to solder, order [EEprom programming service](https://www.buyicnow.com/ser.php?i=2) too and send them the hex file via eMail so they can flash it for you)   
+- 100nF ceramic capacitor (through hole, 5mm hole spacing, 50V) https://www.aliexpress.com/item/1005003480051494.html   
+- PIC programmer (optional, if you don't order from buyicnow with the programming service, see [here](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) for details)    
+
+# Power Bank (optional):   
+To use the Cart Reader on the go you can connect it to a power bank. But it is important that the power banks supports low current devices without shutting off. 
+
+For example it could say something like this "Even Wider Compatibility Unlike the market’s most power banks incapable of charging low-current accessories, INIU portable charger can work with not only all the phones, tablets but your smaller devices like AirPods, Bluetooth headphones, fitness trackers, smart watches, etc."    
+Source: https://www.amazon.com/INIU-High-Speed-Flashlight-Powerbank-Compatible/dp/B07CZDXDG8   

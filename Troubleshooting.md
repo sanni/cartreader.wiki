@@ -1,0 +1,104 @@
+## When is a ROM bad?
+
+A ROM was dumped correctly when the CRC32 was found and the ROM was renamed to no-intro standards.
+````
+Saving to GB/ROM/ZELDA DIN/780/...
+[*******************]
+Checksum: FE8F -> OK
+CRC32... D7E9F5D7 -> Legend of Zelda, The - Oracle of Seasons (USA, Australia).gbc
+Press Button...
+````
+
+In contrast a bad dump will trigger a "Not found" after the CRC32 and the LED will turn red. 
+````
+Saving to GB/ROM/ZELDA DIN_A_7/779/...
+[*******************]
+Checksum: 46B4 != FE8F
+Invalid Checksum
+CRC32... 2B99EF7E -> Not found
+Press Button...
+````
+That being said, the databases are not perfect so in rare cases instead of a bad dump it also could be an unknown ROM version or a database error.
+Also not all systems have no-intro databases on the SD card yet.
+
+## Cleaning
+In case of a bad dump the first thing you should do is to clean the cartridge with rubbing alcohol and a q-tip until the q-tip does not turn black anymore. You can also insert the cartridge repeatably to mechanically clean the cartridge slot.
+The game playing fine in a console does not mean it will dump correctly since the OSCR does not perfectly mimics a console.
+
+## Log File
+You will find a OSCR_LOG.txt in the root folder of the SD card. This file saves all the output displayed on the screen. If you need to ask for help you should always add at least part of the log file to your post. It holds important info like HW and firmware version.
+
+````
+OSCR HW5 V12.4
+
+[+] Game Boy
+[+] Game Boy (Color)
+
+HEADER CHECKSUM ERROR
+
+Press Button to
+ignore or clean
+cart and try again
+
+Title: ZELDA DIN_A_7
+Revision: 0
+Mapper: MBC5
+ROM Size: 32 KB
+Save Size: 8 KB
+
+Press Button...
+
+[+] Read ROM
+
+Saving to GB/ROM/ZELDA DIN_A_7/779/...
+[*******************]
+Checksum: 46B4 != FE8F
+Invalid Checksum
+CRC32... 2B99EF7E -> Not found
+Press Button...
+````
+
+## Self Test
+If you just soldered the OSCR together there might be some bridged pins. You can run the Self Test to check.
+````
+Self Test
+
+Remove all Cartridges
+before continuing!!!
+
+Press Button...
+
+Testing 1K resistor 
+Testing short to GND
+Testing short between pins
+Error: Pin A12 + D49
+
+Press Button...
+````
+## Updating to the latest Github code
+It might be that the current portable release is behind the active development tree and your issue was already solved in the meantime.  
+To update to the latest Github code you can download and extract the current portable release [VXX.X_Portable.zip](https://github.com/sanni/cartreader/releases) and [the latest development tree](https://github.com/sanni/cartreader/archive/refs/heads/master.zip) and then copy all the *.ino files from cartreader-master.zip\cartreader-master\Cart_Reader\ to VXX.X_Portable\Arduino IDE Portable\portable\sketchbook\Cart_Reader\. Then follow the [update guide](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino#to-upload-the-firmware-to-the-cart-reader-please-follow-these-steps).   
+
+## Black Screen
+If you just get a black screen after turning the OSCR on you can change the output to [Serial Monitor](https://github.com/sanni/cartreader/wiki/Serial-Monitor) to get some additional information.    
+
+````
+Cartridge Reader
+2023 github.com/sanni
+SD Error
+
+Press Button...
+````
+
+If you then also get an SD error over Serial you need to check the SPI pins D50-D53 both on the Mega Pro and the Main PCB's EXP2 header.   
+
+![984944](https://user-images.githubusercontent.com/19169494/224292109-a7833ac2-7c29-4a3e-8cdc-83fb94f0ac8c.jpg)
+
+## Schematics
+Once you know what pins are bridged together you can consult the schematics to find out where they are located on the PCBs.
+
+Main PCB:
+![image](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/main_pcb_hw5_schematic.jpg)
+
+Six Slot Adapter:
+![image](https://github.com/sanni/cartreader/blob/master/hardware/six_slot_adapter/six_slot_adapter_schematic.jpg)
