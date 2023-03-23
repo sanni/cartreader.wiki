@@ -59,10 +59,11 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 - 50 pin 2.54mm Master System slot https://www.aliexpress.com/item/1005001884522039.html (2x25 straight)     
 
 # Screws:  
-- 18mm long M2 female-female spacers, 3mm in diameter https://www.aliexpress.com/item/4001271908929.html     
+- 18mm or 19mm long M2 female-female spacers, 3mm in diameter https://www.aliexpress.com/item/4001271908929.html     
+(Note: The gap between the two PCBs is ~18.5mm, with the 18mm spacers you will have to add one of the 1mm plastic washers to each spacer)
 - 10mm long M2 screws https://www.aliexpress.com/item/32971605141.html    
 - 6mm long M2 screws https://www.aliexpress.com/item/32971605141.html   
-- 1mm thick M2 washers https://www.aliexpress.com/item/33021883302.html     
+- 1mm thick M2 plastic washers https://www.aliexpress.com/item/33021883302.html     
 - 3mm thick M2 brass inserts https://www.aliexpress.com/item/4000585933306.html     
      
 # Misc:   
