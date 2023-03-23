@@ -1,6 +1,7 @@
 For building the Open Source Cartridge Reader you need the following tools:
 - soldering station and solder    
 ![image](https://dl.dropboxusercontent.com/s/ttzepiii2dav5mb/IMG_0645.jpg?dl=1)     
+flux is also incredibly useful.
 
 - box cutter    
 ![image](https://dl.dropboxusercontent.com/s/xz456b041ywd9re/IMG_0648.jpg?dl=1)     
