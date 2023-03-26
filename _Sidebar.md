@@ -2,6 +2,7 @@
 [[Overview]]     
 [[Supported Systems]]   
 [[List of user-created Adapters]]   
+[Discord Server (Unofficial)](https://discord.gg/YVxv7BnzXt)
 
 # Build Guide  
 [[Recommended Tools]]        
