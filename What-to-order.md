@@ -83,6 +83,9 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 - 100nF ceramic capacitor (through hole, 5mm hole spacing, 50V) https://www.aliexpress.com/item/1005003480051494.html   
 - PIC programmer (optional, if you don't order from buyicnow with the programming service, see [here](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) for details)    
 
+# Vselect: Automatic Voltage Selection (Optional)
+Allow the firmware to change the voltage for you. See the full write-up on [[Automatic Voltage Selection]] for more details.
+
 # Power Bank (optional):   
 To use the Cart Reader on the go you can connect it to a power bank. But it is important that the power banks supports low current devices without shutting off. 
 
