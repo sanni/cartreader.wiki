@@ -1,8 +1,16 @@
-# Parts list for building a Cart Reader V5   
+The OSCR mostly uses off-the-shelf modules and a few custom designed PCBs. Here you will find links to everything you need to buy in order to build an Open Source Cartridge Reader yourself. If you're not comfortable with buying from Aliexpress you will also find a list of local vendors that offer part kits.   
 
 ![image](https://dl.dropboxusercontent.com/s/prw0tqas7rm1spf/hw5_options.jpg?dl=1)   
 
-# Expected parts price for one unit     
+# List of sellers offering DIY part kits    
+- [Bonzo's Retro Shop](https://bonzosretro.shop/products/sanni-cart-reader-v5)    
+-   
+-   
+ 
+Note: This list only contains links to part kits and not prebuilt cart readers. Its intention is to lower the barriers to entry for (first time) DIYers. The sellers are not vetted so always use caution and common sense when buying online, especially since this is a public wiki and everyone can add new links.   
+
+# Parts list sourced from Aliexpress/JLCPCB   
+Expected parts price for one unit     
 [Picture of Aliexpress order](https://www.dropbox.com/s/63pptoy2fv9ahbl/aliexpress_order.png?dl=0) $94 incl. 19% Tax and Shipping      
 [Picture of JLCPCB order](https://www.dropbox.com/s/dft06rmy16fq73s/jlcpcb_order.jpg?dl=0) $22 for PCBs, $17 for 3d printed frame = $40 incl. 19% Tax and Shipping      
 **Total:** $134
