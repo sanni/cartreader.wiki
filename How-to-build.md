@@ -2,6 +2,8 @@ The Open Source Cartridge Reader consists out of different modules that need to 
 
 ![](https://user-images.githubusercontent.com/19169494/178138269-c49aa8b1-24fe-4b96-b5a2-726f18ded29e.jpg)
 
+Note: This build guide is based on [Revision 3 of the HW5 main pcb](https://github.com/sanni/cartreader/tree/16f4a757214085486463b85b367d6a8e077bae67/hardware/main_pcb_hw5) but you can build Revision 4 the same way by ignoring the [Vselect](https://github.com/sanni/cartreader/wiki/Automatic-Voltage-Selection) SMD part footprints on the front side as the Vselect build needs more complicated soldering.
+
 # Build videos:    
 [Kytor Industries](https://www.youtube.com/@kytor) made a really good video of the build process, click on the image below to open Youtube.      
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/yZaGvuH10MY/0.jpg)](https://www.youtube.com/watch?v=yZaGvuH10MY)   
