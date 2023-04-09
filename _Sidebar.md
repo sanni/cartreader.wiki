@@ -20,6 +20,7 @@
 [[Troubleshooting]]    
 [[Designing your own Adapters]]   
 [[Serial Monitor]]   
+[[Savegame Conversion]]   
 
 # Older Revisions   
 [[About]]    
