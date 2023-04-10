@@ -5,7 +5,7 @@
 ### Setup   
 Apply the following switch settings:    
 
-![image][switches_eep]   
+![image](https://dl.dropboxusercontent.com/s/4x16gvsg1kd6rbm/n64_jumper3v3_eep.jpg?dl=1)     
 (HW4/5 only have the 3V switch)   
 
 
@@ -19,4 +19,3 @@ Insert the N64 cartridge into the N64 slot and power on the cart reader.
 Since N64 ROMS are quite big there is an option to dump the ROM and calculate the CRC32 at the same time called "fastcrc". Without it would dump the ROM first and then calculate the CRC32.        
 Doing both simultaneously is faster but it does not work with all Cart Reader/Mega Pro 2560/SD card combinations. 
 If you have issues dumping N64 ROMs you can disable fastcrc by adding // in front of "#define fastcrc" found under HW CONFIGS in Cart_Reader.ino.   
-
