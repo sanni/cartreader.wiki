@@ -43,6 +43,7 @@
 
 # NES and Famicom  
 [[Dumping NES Games]]   
+[[Adding auto mapper to a game]]
 
 # Game Boy    
 [[Reading a Game Boy rom]]   
