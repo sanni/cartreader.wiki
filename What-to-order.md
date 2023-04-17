@@ -87,7 +87,7 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 
 # snesCIC (optional for dumping SNES carts with SA1 chip):     
 - [PIC_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/cic_adapter/PIC_adapter_gerber.zip) PCB (just upload the zip to jlcpcb.com)
-- MICROCHIP PIC12F629-I/P flashed with [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/tree/develop/cic) https://www.buyicnow.com/it.php?i=114 (DIP version, easier to solder, order [EEprom programming service](https://www.buyicnow.com/ser.php?i=2) too and send them the hex file via eMail so they can flash it for you)   
+- MICROCHIP PIC12F629-I/P flashed with [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/tree/develop/cic) https://www.buyicnow.com/it.php?i=114 (DIP version, easier to solder, order [EEprom programming service](https://www.buyicnow.com/ser.php?i=2) too and send them the hex file via eMail so they can flash it for you) https://www.aliexpress.us/item/3256804860792483.html 
 - 100nF ceramic capacitor (through hole, 5mm hole spacing, 50V) https://www.aliexpress.com/item/1005003480051494.html   
 - PIC programmer (optional, if you don't order from buyicnow with the programming service, see [here](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) for details)    
 
