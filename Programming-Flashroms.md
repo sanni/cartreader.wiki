@@ -9,4 +9,11 @@ Currently there is no flash adapter PCB for HW5 but you can modify the HW3 adapt
 
 This flash adapter PCB uses the SOP44 and TSOP48 adapters from a TL866 programmer and has two switches to change the pinout of the SOP44 between 29L3211 and 29LV160.   
 
-![233331268-2515b94e-36c3-434f-a24f-5d3a1feef74c](https://user-images.githubusercontent.com/19169494/233434156-d4172022-2363-4b13-8a3e-62b0a52e1d9e.JPG)
+![image](https://dl.dropboxusercontent.com/s/se86md3ekd17k3p/68747470733a2f2f646c2e64726f70626f7875736572636f6e74656e742e636f6d2f732f6337796873317430346c6d6a6e706f2f666c6173685f616461707465722e6a70673f646c3d31.jpg?dl=1)   
+
+More info:    
+- [AM29F016/AM29F032](https://github.com/sanni/cartreader/wiki/AM29F016-AM29F032)
+- [MX29F1610](https://github.com/sanni/cartreader/wiki/MX29F1610)
+- [MX29L3211](https://github.com/sanni/cartreader/wiki/MX29L3211)
+- [MX29LV160](https://github.com/sanni/cartreader/wiki/MX29LV160)
+- [S29GL032](https://github.com/sanni/cartreader/wiki/S29GL032)
