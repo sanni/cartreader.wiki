@@ -59,4 +59,5 @@
 [[Reading Master System games]]   
 
 # Other    
-[[WonderSwan (Color)]] 
+[[WonderSwan (Color)]]  
+[[Programming Flashroms]]  
