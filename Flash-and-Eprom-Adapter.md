@@ -25,7 +25,7 @@ More info:
 ![image](https://dl.dropboxusercontent.com/s/0siq2s9yxaxk87y/68747470733a2f2f646c2e64726f70626f7875736572636f6e74656e742e636f6d2f732f333575797661306438707868626b6f2f3237433332322e6a70673f646c3d31.jpg?dl=1)   
 
 Parts:   
-- PCB(27c322_adapter.zip, 1.2mm thickness): https://github.com/sanni/cartreader/tree/bd3eaa106b6e4cbdffbfa89a3fb5fedf3e028b17/pcb/adapters   
+- PCB([27c322_adapter.zip](https://github.com/sanni/cartreader/tree/bd3eaa106b6e4cbdffbfa89a3fb5fedf3e028b17/pcb/adapters), 1.2mm thickness)    
 - 2x 12V Step-up converter: https://www.ebay.com/itm/201919379310    
 - 1x 10K resistor (through-hole)   
 - 1x 1K resistor (through-hole)   
