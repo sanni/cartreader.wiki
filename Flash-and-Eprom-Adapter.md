@@ -1,3 +1,7 @@
+***
+ Important: These adapters only work with HW3 and not with HW5. 
+***
+
 ## Flash adapter PCB:
 
 ![image](https://dl.dropboxusercontent.com/s/se86md3ekd17k3p/68747470733a2f2f646c2e64726f70626f7875736572636f6e74656e742e636f6d2f732f6337796873317430346c6d6a6e706f2f666c6173685f616461707465722e6a70673f646c3d31.jpg?dl=1)   
