@@ -16,12 +16,15 @@ Expected parts price for one unit
 **Total:** $134
 
 # Warning     
-There is a new Mega 2560 Pro PCB design that does not work with 3.3V anymore. The Cart Reader only turns on at the 5V switch setting. The old design originally created by RobotDyn but cloned by other companies too still works fine. Therefore it is advised to buy a Mega Pro with the old PCB design.
+There is a new Mega 2560 Pro PCB design that does not work with 3.3V anymore. The Cart Reader only turns on at the 5V switch setting. Therefore it is advised to buy a Mega Pro with the old PCB design.
       
 ![image](https://dl.dropboxusercontent.com/s/k553fda1etez7jh/goodvsbad.jpg?dl=1)   
 
+Specifically you are searching for an Mega 2560 Pro that looks like this:   
+
+![mega2560](https://user-images.githubusercontent.com/19169494/233834795-fcce813f-6512-4e54-9070-06cbb5aabd6b.jpg)
+
 Background: The Cart Reader under-volts the Atmega2560 to 3.3V when dumping GBA/N64 to achieve the proper voltage levels on all data and address pins.  
-The Mega Pros listed here have been confirmed to use the old design that in most cases didn't have an issue running at 3.3V.    
 
 # PCBs:    
 - Download [main_pcb_hw5_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/main_pcb_hw5_gerber.zip) and either the [six_slot_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/six_slot_adapter/six_slot_adapter_gerber.zip) for the 7-slot build or [any single adapter PCB](https://github.com/sanni/cartreader/tree/master/hardware) for the 2-slot build like the [n64_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/n64_adapter/n64_adapter_gerber.zip) and upload them to a [PCB maker](https://github.com/sanni/cartreader/wiki/How-to-order-a-PCB)
@@ -33,7 +36,7 @@ The Mega Pros listed here have been confirmed to use the old design that in most
 (use FDM printer with PLA, SLA resin doesn't work that good with the heat-set inserts)    
 
 # Modules:    
-- Mega 2560 Pro [Aliexpress](https://www.aliexpress.com/item/32904052177.html) [Reichelt](https://www.reichelt.de/at/de/arduino-kompatibles-mega-2560-pro-board-ard-mega2560-pro-p299355.html?&nbc=1) [Pollin](https://www.pollin.de/p/microcontroller-mega-2560pro-811323)        
+- Mega 2560 Pro [Aliexpress](https://www.aliexpress.com/w/wholesale-Mega-2560-Pro.html) [Amazon](https://www.amazon.com/s?k=mega+2560+pro) [Reichelt](https://www.reichelt.de/at/de/arduino-kompatibles-mega-2560-pro-board-ard-mega2560-pro-p299355.html?&nbc=1) [Pollin](https://www.pollin.de/p/microcontroller-mega-2560pro-811323)        
 - MKS MINI12864 V3 LCD https://www.aliexpress.com/item/1005002998072234.html     
 - SI5351 clock generator https://www.aliexpress.com/item/4000040035169.html (The clock generator is only needed for N64/SNES/NP/SV)
      
