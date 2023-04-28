@@ -1,4 +1,4 @@
-# Open Source Cart Reader V5    
+# Cart Reader V5    
 [[Overview and User Guide]]     
 [[Supported Systems]]   
 [[List of user-created Adapters]]   
