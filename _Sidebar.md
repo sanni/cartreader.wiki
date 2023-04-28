@@ -1,8 +1,8 @@
-# Open Source Cart Reader    
-[[Overview]]     
+# Open Source Cart Reader V5    
+[[Overview and User Guide]]     
 [[Supported Systems]]   
 [[List of user-created Adapters]]   
-[Discord Server (Unofficial)](https://discord.gg/YVxv7BnzXt)
+[Community Discord Server](https://discord.gg/YVxv7BnzXt)
 
 # Build Guide  
 [[Recommended Tools]]        
