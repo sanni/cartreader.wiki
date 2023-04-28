@@ -1,5 +1,5 @@
 # Cart Reader V5    
-[[Overview and User Guide]]     
+[[Overview]]     
 [[Supported Systems]]   
 [[List of user-created Adapters]]   
 [Community Discord Server](https://discord.gg/YVxv7BnzXt)
