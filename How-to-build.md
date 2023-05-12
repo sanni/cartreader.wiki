@@ -14,7 +14,7 @@ Another excellent video was made by [Dubesinhower](https://www.youtube.com/@dube
 # Written Build Guide      
 
 ## 1) Flashing the Arduino   
-Before you start with the build you should make sure you have everything set-up correctly to flash the Arduino code. To test this plug the **unmodified**(SMD fuse not removed yet) Arduino Mega into your PC and upload the code as described [here](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino).    
+Before you start with the build you should make sure you have everything set-up correctly to flash the Arduino code. To test this plug the **unmodified**(SMD fuse not removed yet) Arduino Mega into your PC and upload the code as described [here](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino). This is also a good time to visually inspect the Atmega2560's pins. There have been cases where pins on the chip were bridged or even broken off from the factory.   
 
 #### Info: Once you removed the SMD fuse from the Arduino it will no longer turn on on its own and from there on will need the main PCB to receive power. So it's best to flash it at least once before you de-solder the fuse.     
 
