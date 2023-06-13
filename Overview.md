@@ -40,4 +40,6 @@ Since all cartridge slots are wired in parallel you are only allowed to plug in 
 
 Before dumping a cartridge you should clean the gold contacts with a q-tip dipped in rubbing alcohol until it does not come out black anymore.    
 
-![image](https://dl.dropboxusercontent.com/s/ju1q5g03jvt4iq8/cleancontacts.jpeg?dl=1)      
+![image](https://dl.dropboxusercontent.com/s/ju1q5g03jvt4iq8/cleancontacts.jpeg?dl=1)
+
+You should also only insert or remove cartridges while the Cart Reader is turned off, and not have any cart inserted while you are doing a firmware update.
