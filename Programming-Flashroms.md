@@ -7,3 +7,5 @@ Currently there is no flash adapter PCB for HW5 but you can modify the [HW3 flas
 ![233331256-3df5bf89-e27d-459d-a9a0-66ffc0c9d6cc](https://user-images.githubusercontent.com/19169494/233434145-4053a92e-4654-4ac5-99b0-693b01b133bd.jpg)
 ![233331265-7cd45f8b-efcd-4b0a-b958-19cb031c29db](https://user-images.githubusercontent.com/19169494/233434152-7b45b8d3-91d7-487a-8956-3b54ed19d108.JPG)
 
+The modified flash adapter will still work with HW3.   
+
