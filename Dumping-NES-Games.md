@@ -15,6 +15,9 @@ Switch settings for HW3:
 
 The mapper and size gets selected automatically but that currently doesn't work for all games.
 So you might have to browse through the included database.
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/C7_v41MZW6c/0.jpg)](https://www.youtube.com/watch?v=C7_v41MZW6c)     
+
 You can enable fast scrolling when you press and hold the rotary encoder button until the LED lights up. It scrolls 30 entries at once, to deactivate hold the button pressed until the LED lights up again.
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ihO57j_eyWU/0.jpg)](https://www.youtube.com/watch?v=ihO57j_eyWU)      
