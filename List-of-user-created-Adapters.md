@@ -14,5 +14,7 @@ Follow [this link](https://github.com/sanni/cartreader/discussions/354) to see a
 - SNK Neo Geo Pocket   
 - Watara Supervision    
 - Super A'Can    
-
+- MSX   
+- Pokemon Mini   
+ 
 
