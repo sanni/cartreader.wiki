@@ -44,7 +44,8 @@
 | Magnavox Odyssey 2         | Read |      | Using custom adapter                                                                                                                                                                                                                |
 | Super A'Can                | Read | Read/Write | Using custom adapter    
 | Super A'Can Flashcart      | Read/Write | Read/Write | Using custom adapter     
-
+| MSX        | Read | Read/Write | Using custom adapter                                                                                                                                                                                                                
+| Pokemon Mini         | Read |      | Using custom adapter                                                                                                                                                                                                                
 
 #### Notes:    
 - Supported* does not mean that it can read all available cartridges.  
