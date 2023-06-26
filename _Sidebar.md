@@ -60,4 +60,12 @@
 
 # Other    
 [[WonderSwan (Color)]]  
-[[Programming Flashroms]]  
+
+# Flashrom Programmer
+[[Flash-Adapter]]     
+[[AM29F016-AM29F032]]  
+[[MX29F1610]]  
+[[MX29L3211]]  
+[[MX29LV160]]  
+[[MX29LV320]]  
+[[S29GL032]]  
