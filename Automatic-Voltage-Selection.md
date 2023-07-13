@@ -33,7 +33,7 @@ You will need several components. The easiest way to get the right components is
 * 2x 0.1uF Ceramic Capacitor, 0402 package. ([DigiKey](https://www.digikey.com/en/products/detail/tdk-corporation/C1005X7R1C104K050BC/2093220)|[Mouser](https://www.mouser.com/ProductDetail/810-C1005X7R1C104K))
 * 1x 10uF Ceramic Capacitor, 0402 package. ([DigiKey](https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL05A106MP5NUNC/3887108)|[Mouser](https://www.mouser.com/ProductDetail/187-CL05A106MP5NUNC))
 * 1x 560 Ohm Resistor, 0402 package. ([DigiKey](https://www.digikey.com/en/products/detail/yageo/RC0402JR-07560RL/726492)|[Mouser](https://www.mouser.com/ProductDetail/603-RC0402JR-07560RL))
-  * If using a TPS2112, then you should use a 280-ohm value resistor instead. ([DigiKey](https://www.digikey.com/en/products/detail/yageo/RC0402FR-07280RL/726578)|[Mouser](https://www.mouser.com/ProductDetail/603-RC0402FR-07280RL))
+  * If using a TPS2112, then you should use a 360-ohm (or higher, up to 500) value resistor instead. ([DigiKey](https://www.digikey.com/en/products/detail/yageo/RC0402FR-07360RL/5280992)|[Mouser](https://www.mouser.com/ProductDetail/603-RC0402FR-07360RL))
 
 Note: While you only need 1-2 of each of the 0402 package capacitors and resistors, it's recommended that you purchase at least 10 as you are likely to lose some.
 
