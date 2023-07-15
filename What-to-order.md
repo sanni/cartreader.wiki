@@ -4,7 +4,7 @@ The OSCR mostly uses off-the-shelf modules and a few custom designed PCBs. Here 
 
 # List of sellers offering DIY part kits    
 - [Bonzo's Retro Shop](https://bonzosretro.shop/products/sanni-cart-reader-v5)    
--   
+- [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-complete-kit-diy) (A [PCB-only kit](https://store.starshade.dev/product/oscr-hw5-pcb-kit) is also available)
 -   
  
 Note: This list only contains links to part kits and not prebuilt cart readers. Its intention is to lower the barriers to entry for (first time) DIYers. The sellers are not vetted so always use caution and common sense when buying online, especially since this is a public wiki and everyone can add new links.   
