@@ -19,7 +19,7 @@ The RTC installation described on this page requires at least HW5 Revision 5. It
 The components list is short, requiring only three (plus a CR1616 battery, of course).
 * DS3231MZ ([DigiKey](https://www.digikey.com/en/products/detail/analog-devices-inc-maxim-integrated/DS3231MZ/2754396)|[Mouser](https://www.mouser.com/ProductDetail/700-DS3231MZ/V+T))
 * Battery Retainer ([DigiKey](https://www.digikey.com/en/products/detail/keystone-electronics/3012/1627783)|[Mouser](https://www.mouser.com/ProductDetail/534-3012))
-* 1x 0.1uF Ceramic Capacitor, 0402 package ([DigiKey](https://www.digikey.com/en/products/detail/tdk-corporation/C1005X7R1C104K050BC/2093220)|[Mouser](https://www.mouser.com/ProductDetail/810-C1005X7R1C104K)) (Note: Vselect also uses this same capacitor)
+* 1x 0.1uF Ceramic Capacitor, 0402 package ([DigiKey](https://www.digikey.com/en/products/detail/tdk-corporation/C1005X7R1C104K050BC/2093220)|[Mouser](https://www.mouser.com/ProductDetail/810-C1005X7R1C104K)) (Note: Vselect also uses this same model of capacitor)
 
 ## Component Locations
 * U2: DS3231MZ
