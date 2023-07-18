@@ -14,7 +14,8 @@
 [[How to flash the Arduino]]   
 [[Flashing the snesCIC]]    
 [[Preparing the SD card]]  
-[[Automatic Voltage Selection]]
+[[Automatic Voltage Selection]]  
+[[Real‐Time Clock]]
 
 # Advanced   
 [[Troubleshooting]]    
