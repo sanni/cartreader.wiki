@@ -21,3 +21,21 @@ Parts:
 - TL866 TSOP48 adapter   
 - 2x40 pinheaders  
 - SMD slide switch (LCSC Part Number C128955)   
+
+## Pinouts of the TL866 adapter pcbs for reference:
+
+AM29F032 TSOP40:     
+
+![AM29F032](https://github.com/sanni/cartreader/assets/19169494/8020549a-3285-47bc-9065-fe7637cf2915)
+
+MX29LV320 TSOP48:  
+   
+![MX29LV320](https://github.com/sanni/cartreader/assets/19169494/0b18c08b-bb7c-42f3-8079-fe26bbbd5063)
+
+MX29L3211 SOP44:   
+  
+![MX29L3211](https://github.com/sanni/cartreader/assets/19169494/9dedd3fe-6bdc-4211-afea-417f525d8732)
+
+MX29LV160 SOP44:     
+![MX29LV160](https://github.com/sanni/cartreader/assets/19169494/400462ec-4022-49fb-8253-7c51e2b5745c)
+
