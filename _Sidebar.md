@@ -13,7 +13,7 @@
 [[How to order a PCB]]   
 [[How to flash the Arduino]]   
 [[Flashing the snesCIC]]    
-[[Preparing the SD card]]  
+[[Preparing the SD Card]]  
 [[Automatic Voltage Selection]]  
 [[Real‐Time Clock]]
 
