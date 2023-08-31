@@ -14,9 +14,9 @@ Due to the relative cheapness of SD cards these days, it's recommended you get a
 | Master System    | 4MB       | 8,192     | 4,096     | 2,048     | 43.2MB    |
 |                  |           |           |           | **Total** | 14.84GB   |
 
-*The largest ROM size is either based on the largest ROM from an original cartridge or the maximum theoretical size supported by a system.
-
-**Max is the total rough size of the known dumped games.
+> \*The largest ROM size is either based on the largest ROM from an original cartridge or the maximum theoretical size supported by a system.
+>
+> \*\*Max is the total rough size of the known dumped games.
 
 As you can see, 8 or 16GB is likely enough for most people. However, with how cheap SD cards are these days, 32GB can often be found for the same price as an 8GB or 16GB card. The only benefit of larger cards is that they can usually take more write cycles before wearing out.
 
