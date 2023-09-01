@@ -37,7 +37,7 @@ Once you have your card and a reader and are ready to use it with the OSCR follo
 Before using an SD card with the OSCR first you should always format it, whether it is new or used. After that, we will copy the necessary files to the card.
 
 ### Formatting the SD Card
-Follow the steps below to format your SD card.
+You can use the [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) to format the memory card. If that doesn't work, try following the steps below to format your SD card. Once the SD card is formatted, it's time to [copy the files to it](#copying-the-files).
 
 **Important**: Formatting an SD card erases all data on the card. Be sure to select the correct drive when formatting. If you are not tech savvy you should consider unplugging any other external devices from your computer before following the steps below.
 
