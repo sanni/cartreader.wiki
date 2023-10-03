@@ -122,7 +122,7 @@ If you buy parts for 10 Cart Readers at once you only pay **~$280** which brings
 [discussion]:       <https://github.com/sanni/cartreader/discussions/58>
 [single_cr]:        <https://dl.dropboxusercontent.com/s/gd748qjj1u6p8pz/blue.jpg?dl=1>
 [lcsc_spreadsheet]: <https://www.dropbox.com/s/pzq9ccqypj1s9x5/LCSC_COM_BOM.xlsx?dl=1>
-[lcsc_bom]:         <https://lcsc.com/user/bom>
+[lcsc_bom]:         <https://www.lcsc.com/bom>
 [flash_snescic]:    <https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC>
 [sa1_list]:         <https://en.wikipedia.org/wiki/List_of_Super_NES_enhancement_chips#List_of_Super_NES_games_that_use_enhancement_chips>
 
