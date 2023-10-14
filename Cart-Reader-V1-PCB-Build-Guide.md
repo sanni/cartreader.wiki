@@ -1,5 +1,3 @@
-**Cart Reader V1 PCB Build Guide**
-
 A) After you have received the printed circuit board you have to separate the the parts. Just use a sharp cutter and a metal ruler to score the PCB where you want to separate it, about 5 passes on both sides on each breaking point should be enough.
 
 ![ncrs_01_cut](https://github.com/sanni/cartreader/assets/19169494/823e44fa-2277-4684-b9f7-b1a5eb7676b0)
