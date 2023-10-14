@@ -12,3 +12,7 @@ The latest Arduino sketch should still be compatible as long as you do the follo
 // If you are using the old version with only one button add // in front of the next line
 //#define enable_Button2
 ```
+
+### More information:    
+[[Cart Reader V1 PCB Build Guide]]     
+[[Cart Reader V1 User guide]]    
