@@ -96,12 +96,12 @@ Make sure you try to touch the pin of the IC and not the solder or pad when test
 
 Next, finish building the main PCB. After that, attach only the LCD, not the six-slot adapter, and power it on. Use your multimeter set to measure DC voltage and check the voltages between:
 * Pin 6 and GND, should be 5V
-* Pin 8 and GND, should be 3.3V
 * Pin 7 and GND, should be 3.3V
+* Pin 8 and GND, should be 3.3V
 
 On the OSCR, select "Mega Drive/Genesis" and use your multimeter again to check the voltages between:
 * Pin 6 and GND, should be 5V
-* Pin 8 and GND, should be 5V
-* Pin 7 and GND, should be 3.3V
+* Pin 7 and GND, should be 5V
+* Pin 8 and GND, should be 3.3V
 
-If these tests passed, congratulations! You've successfully installed Vselect! Make sure to ensure that you enable the option in the firmware every time you update. You may want to consider repeating the pin 6-7 tests after every update to ensure that Vselect is still working properly.
+If these tests pass, congratulations! You've successfully installed Vselect! Make sure to ensure that you enable the option in the firmware every time you update. You may want to consider repeating the pin 6-7 tests after every update to ensure that Vselect is still working properly.
