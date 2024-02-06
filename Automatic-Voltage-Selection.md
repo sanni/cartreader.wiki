@@ -81,7 +81,7 @@ Note: Louis Rossmann tends to swear a lot in his videos.
 ## Testing
 Once the components are installed, it is very important that you test for shorts before giving power to the board. Use a multimeter set to continuity mode and ensure there is no continuity between the various pins of the TPS2113 (the IC). If you find continuity between the pins of the IC, then the pins have been shorted, and you must rectify that before proceeding.
 
-![image](https://user-images.githubusercontent.com/7105333/227799640-c7fe6b43-e495-4f35-b2e6-69ae73f7159e.png)
+![image](https://github.com/sanni/cartreader/assets/10092987/51488833-47c5-4bb1-badc-fcb58429d3f9)
 
 After verifying there are no shorts between pins, test to ensure there is continuity between:
 * Pin 2 and GND
