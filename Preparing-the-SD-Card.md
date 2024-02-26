@@ -25,7 +25,6 @@ The speed of the SD card does not generally affect how quickly the OSCR can dump
 * [SanDisk](https://www.amazon.com/dp/B002OWHZMI)
 * [Samsung](https://www.amazon.com/dp/B09B1CQ4WY)
 * [Kingston](https://www.amazon.com/dp/B012GNQI5Y)
-* [Patriot](https://www.amazon.com/dp/B002TABU5I)
 
 Buying whichever of the above is cheapest and in stock will provide good results for most people. There are some cards that simply don't work with no indication as to why, in this case just try another SD card.
 
