@@ -8,9 +8,9 @@ Supported cartridge types are the [MBC5 Cart following the design by Reiner Zieg
 
 ![](https://dl.dropboxusercontent.com/s/q6r3y2lzvev70a1/adapter_pcb%20%282%29.jpg?dl=1)     
 
-Also supported are the HDR MBC30: https://github.com/HDR/MBC30-Flashcart
-And HDR GameBoy Cam: https://github.com/HDR/Gameboy-Camera-Flashcart
-There is also a more general CFI option that could work with more carts if they have a compatible flash protocol.
+Also supported are the HDR MBC30: https://github.com/HDR/MBC30-Flashcart    
+And HDR GameBoy Cam: https://github.com/HDR/Gameboy-Camera-Flashcart    
+There is also a more general CFI option that could work with more carts if they have a compatible flash protocol.    
 
-Once you have selected your flash cartridge type it will ask for a file and then flash said file to the cartridge.    
+Once you have selected your flash cartridge type it will ask for a file and then flash said file to the cartridge.      
 
