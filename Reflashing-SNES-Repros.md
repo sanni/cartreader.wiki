@@ -33,6 +33,10 @@ For this you need to disconnect the flashrom's WE pin from VCC by removing the s
 
 ![](https://dl.dropboxusercontent.com/s/xlesytl2sy6qbbk/29F032flashing.jpg?dl=1)  
 
+### ExLoRom (Chinese repro with 29LV640)
+![exlorom](https://github.com/sanni/cartreader/assets/19169494/8a8f2656-2511-407a-8f6a-3e83666fb7e8)
+Note: Solder jumper 22 must be closed.   
+
 ### ExHiRom with two flash roms    
 
 You can make a 6MB ExHiRom game like Tales of Phantasia out of a SHVC-1J3M by adding a second 29F033 to the backside.   
