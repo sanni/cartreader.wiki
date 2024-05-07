@@ -33,7 +33,7 @@
 # Nintendo 64   
 [[Read N64 cartridge]]   
 [[Reading a Controller Pak]]   
-[[Reflashing a N64 Repro]]   
+[[Reflashing N64 Repros]]   
 [[Reflashing a Gameshark]]
 
 # Super Nintendo   
