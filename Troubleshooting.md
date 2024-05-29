@@ -109,8 +109,5 @@ If the status LED on main PCB lights up but the display stays dark and the LEDs 
 
 ## Schematics
 
-Main PCB:
-![image](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/main_pcb_hw5_schematic.jpg)
-
-Six Slot Adapter:
-![image](https://github.com/sanni/cartreader/blob/master/hardware/six_slot_adapter/six_slot_adapter_schematic.jpg)
+Main PCB: https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/main_pcb_hw5_schematic.pdf    
+Six Slot Adapter: https://github.com/sanni/cartreader/blob/master/hardware/six_slot_adapter/six_slot_adapter_schematic.pdf    
