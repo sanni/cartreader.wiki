@@ -70,8 +70,12 @@ Next you need to solder quite a few female pin headers. Since you most likely di
 Now solder the two IDC box headers for the display connection. As an alternative you can also use 2.54mm male pin headers.   
 Then solder the second half of the dupont wire and also the two switches. Do not operate the switches while they are still hot from soldering, wait until they have cooled down completely.   
 
+**Note: If you will be using VSelect (automatic voltage selection) *DO NOT* install the voltage switch. Some kits only include a single switch to help avoid this mistake.**
+
 The 470uF capacitor is optional but recommended especially for SNES SA1 games.
 At the front is a spot to solder a 3mm status LED together with its resistor(1K for green LED, 220 Ohm for blue, or anything in between). This is also optional. Inside the LED bulb there is a big metal thing and a small metal thing connected to the two legs. The leg that is connected to the big metal thing needs to be soldered to the square pad on the PCB.     
+
+**NOTE: If you will be using VSELECT (which means you won't be installing a voltage switch) *DO NOT* install the LED/resistor. Some kits do not include them to help avoid this mistake.**
 
 ![image](https://dl.dropboxusercontent.com/s/k1rr7w69n6d08j1/hw5rev1led.jpg?dl=1)  
 
@@ -118,7 +122,7 @@ The finished PCB fits underneath the SNES slot on the six slot adapter PCB.
 ![image](https://dl.dropboxusercontent.com/s/5vc8dgondv8fbzb/HW5_CIC2.jpg?dl=1)  
 
 ## 9) 3D printed frame  
-The [simple frame](https://github.com/sanni/cartreader/blob/ecfe42d5e415dc633e6f625d9ba2602cdfe70416/hardware/main_pcb_hw5/frame.stl) or  the [Main PCB stand](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/Main%20PCB%20Stand%20-%20Right%20N64%20Adapter.stl) can be printed with Cura's default extra fast profile, PLA as material choice works great.   
+The [simple frame](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/Main%20PCB%20Stand%20-%20Right%20N64%20Adapter%20with%20Battery%20Access.step) can be printed with Cura's default extra fast profile, PLA as material choice works great. Kytor also has a [fully enclosed case](https://www.printables.com/model/409926) that is available to download and print.
 
 ![image](https://dl.dropboxusercontent.com/s/j781l5mmi39rzcu/curaframe.jpg?dl=1)    
 
