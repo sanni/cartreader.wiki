@@ -94,6 +94,9 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 - 100nF ceramic capacitor (through hole, 5mm hole spacing, 50V) https://www.aliexpress.com/item/1005003480051494.html   
 - PIC programmer (optional, if you don't order from buyicnow with the programming service, see [here](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) for details)    
 
+# RTC: Real-Time Clock (Optional)
+If you want the modified/created times on the SD card to be the real times you'll need to install the RTC. See the full write-up on [[Real‐Time Clock]] for more details.
+
 # Vselect: Automatic Voltage Selection (Optional)
 Allow the firmware to change the voltage for you. See the full write-up on [[Automatic Voltage Selection]] for more details.
 
