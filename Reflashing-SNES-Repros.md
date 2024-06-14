@@ -16,13 +16,21 @@ Setup the Cartridge Reader Shield's jumpers like so.
 
 And then in the main menu first select "Super Nintendo", then "Flash repro" and then choose the option that corresponds to your repro PCB.  
 
+Automatic:
+- CFI LoROM will write up to 4MB starting from file 0x0 to flashrom 0x0       
+- CFI HiROM will write up to 4MB starting from file 0x0 to flashrom 0x0   
+This only works on flashroms that support CFI. The benefit is that it also works for flashroms that are not currently supported by the manual options.   
+It erases and writes the ROM automatically but it skips the blank-check for increased speed.    
+
+Manual:
 - LoRom (P0) will write up to 8MB starting from file 0x0 to flashrom 0x0.    
 - HiRom (P0) will write up to 4MB starting from file 0x0 to flashrom 0x0.   
 - ExLoRom (P1) will write the first 4MB starting from file 0x0 to flashrom 0x400000. And then a second block up to 4MB from file 0x400000 to flashrom 0x0.    
 - ExHiRom (P1) will write the first 4MB starting from file 0x0 to flashrom 0x400000. And then a second block up to 4MB from file 0x400000 to flashrom 0x0.
-    
-To program the flashrom you need to erase it, then do the blank-check and finally select write to flash it with your rom.   
-While writing a rom to the flashrom the led should blink constantly until the flashing process is completed.   
+
+For the manual options to work the flashrom needs to be on the list of supported SNES repro flashroms found [here](https://github.com/sanni/cartreader/wiki/Supported-Systems).    
+To program the flashrom you need to erase it, then do the blank-check and finally select write to flash it with your ROM.   
+While writing a ROM to the flashrom the led should blink constantly until the flashing process is completed.   
 The flashing can change the snesCIC in the repro to the opposite region, so if your game doesn't boot be sure to toggle the SNES off/on to try it a second time.    
   
 ### Translations       
