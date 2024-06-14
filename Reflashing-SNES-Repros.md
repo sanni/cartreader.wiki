@@ -19,6 +19,7 @@ And then in the main menu first select "Super Nintendo", then "Flash repro" and 
 Automatic:
 - CFI LoROM will write up to 4MB starting from file 0x0 to flashrom 0x0       
 - CFI HiROM will write up to 4MB starting from file 0x0 to flashrom 0x0   
+
 This only works on flashroms that support CFI. The benefit is that it also works for flashroms that are not currently supported by the manual options.   
 It erases and writes the ROM automatically but it skips the blank-check for increased speed.    
 
