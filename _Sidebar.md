@@ -29,6 +29,7 @@
 [[Cart Reader V3]]    
 [[Cart Reader V2]]       
 [[Cart Reader V1]]   
+[[Firmware Archive]]   
 
 # Nintendo 64   
 [[Read N64 cartridge]]   
