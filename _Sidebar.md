@@ -19,6 +19,7 @@
 
 # Advanced   
 [[Troubleshooting]]    
+[[Calibrating the ClockGen]]   
 [[Designing your own Adapters]]   
 [[Serial Monitor]]   
 [[Savegame Conversion]]   
