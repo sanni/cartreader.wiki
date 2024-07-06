@@ -23,5 +23,5 @@ Once the calibration function was loaded place one end of a jumper wire against 
 
 Once you have adjusted the clock to match the values more closely hold the button for a very long time and let it go to save the setting.   
 
-Video:
+Video:    
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/F9LaQG_lc-Q/0.jpg)](https://www.youtube.com/watch?v=F9LaQG_lc-Q)   
