@@ -39,7 +39,7 @@
 [[Reflashing a Gameshark]]
 
 # Super Nintendo   
-[[Reading SNES carts]]   
+[[Reading SNES/SFC carts]]   
 [[Reflashing NP carts]]   
 [[Reflashing SNES/SFC Repros]]  
 [[Reflashing BSX 8M carts]] 
