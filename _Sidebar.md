@@ -41,7 +41,7 @@
 # Super Nintendo   
 [[Reading SNES carts]]   
 [[Reflashing NP carts]]   
-[[Reflashing SNES Repros]]  
+[[Reflashing SNES/SFC Repros]]  
 [[Reflashing BSX 8M carts]] 
 
 # NES and Famicom  
