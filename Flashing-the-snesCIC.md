@@ -11,7 +11,7 @@ The easiest way would be to buy the [PIC12F629](http://www.buyicnow.com/it.php?i
 - PIC12F629 SMD(single slot SNES adapter): https://www.ebay.com/itm/251894930138
 - PICkit: https://www.ebay.com/itm/331524268048    
 - TL866: https://www.ebay.com/itm/114618162080    
-- K150: https://www.aliexpress.com/item/32829564079.html     
+- K150: https://www.aliexpress.com/item/1005006235544329.html     
 - DIY Arduino programmer: https://diyodemag.com/projects/arduino_pic_programmer     
 
 PIC Pinout:   
