@@ -42,6 +42,10 @@ You can reflash some Chinese HiRom/LoRom/ExHiRom/ExLoRom repros that are build l
 
 ![](https://user-images.githubusercontent.com/38383423/117810950-4b9b3700-b260-11eb-86c4-dabf98eced7d.png) 
 
+Cut trace connecting the two solder pads if present and remove any solder that bridges both pads:   
+![vsfadafdgsagega](https://github.com/user-attachments/assets/a5930752-efdc-4446-8479-1695fa5b233b)
+
+Solder wire:  
 ![exlorom](https://github.com/sanni/cartreader/assets/19169494/8a8f2656-2511-407a-8f6a-3e83666fb7e8)  
 Note: Solder jumper 22 must be closed if you want to flash all 8MB of the 29LV640.    
   
