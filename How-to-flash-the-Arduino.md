@@ -67,4 +67,7 @@ You can tell if you have the clock generator installed by comparing your OSCR wi
 
 ## Official Arduino IDE Installer: 
 
-Alternatively you can download and install the [Arduino IDE](https://www.arduino.cc/en/software) and then copy the "libraries" and "Cart_Reader" folder from the current release "VX.X_Portable\Arduino IDE Portable\portable\sketchbook" to "C:\Users\your_username\Documents\Arduino" and launch the Arduino IDE from the start menu.
+Alternatively you can download and install the [Arduino IDE](https://www.arduino.cc/en/software) and then copy the "libraries" and "Cart_Reader" folder from the current release "VX.X_Portable\Arduino IDE\portable\sketchbook" to "C:\Users\your_username\Documents\Arduino" and launch the Arduino IDE from the start menu.   
+It should look like this when done:    
+C:\Users\your_username\Documents\Arduino\Cart_Reader    
+C:\Users\your_username\Documents\Arduino\libraries   
