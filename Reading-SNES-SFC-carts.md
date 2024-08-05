@@ -4,9 +4,11 @@
 
 ### Setup   
 
-For HW3 setup the switches like so:   
+Setup the switches like so:   
 
-![](https://dl.dropboxusercontent.com/s/rj9rf0dcyzeespw/snes_jumper.jpg?dl=1)   
+![](https://dl.dropboxusercontent.com/s/rj9rf0dcyzeespw/snes_jumper.jpg?dl=1) 
+![5vhw5](https://github.com/user-attachments/assets/e77ef5f0-09d2-4142-8244-f9ff9e03c88b)
+   
 
 HW4/5 just needs to be switched to 5V.   
 Then select Super Nintendo in the main menu and again Super Nintendo in the sub-menu. The game should now be automatically recognized and details about it should be shown on the screen.
