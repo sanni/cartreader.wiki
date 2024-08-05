@@ -10,8 +10,10 @@ To know what mapper a cartridge uses you can check this [database](http://nes.dn
 
 ### Setup   
 
-Switch settings for HW3:   
-![](https://dl.dropboxusercontent.com/s/5np6jvcv7x6ilvl/flash_jumper.jpg?dl=1)     
+Switch settings:   
+![](https://dl.dropboxusercontent.com/s/5np6jvcv7x6ilvl/flash_jumper.jpg?dl=1)
+![5vhw5](https://github.com/user-attachments/assets/0754872e-8367-4921-a2b4-784df682719e)
+     
 
 The mapper and size gets selected automatically but that currently doesn't work for all games.
 So you might have to browse through the included database.
