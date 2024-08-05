@@ -5,9 +5,8 @@
 ### Setup   
 Apply the following switch settings:    
 
-![image](https://dl.dropboxusercontent.com/s/4x16gvsg1kd6rbm/n64_jumper3v3_eep.jpg?dl=1)     
-(HW4/5 only have the 3V switch)   
-
+![image](https://dl.dropboxusercontent.com/s/4x16gvsg1kd6rbm/n64_jumper3v3_eep.jpg?dl=1) ![3vhw5](https://github.com/user-attachments/assets/c6203239-f635-419a-8259-7c7a9db9736f)
+   
 
 ### Important: For reading EEPROM saves you will need to have the Adafruit Clock Generator installed.
 (Reading/writing Eeprom might not work with repros)  
