@@ -21,6 +21,7 @@ All use the same main PCB:
 ![image](https://dl.dropboxusercontent.com/s/xy4tg4ub5ldgtm9/hw5_pcb.jpg?dl=1)     
 
 On the side there are two switches. One turns the OSCR On and OFF and the other selects between 3.3V or 5V.   
+Systems that need to be switched to 3V have "(3V)" in their menu name.
 
 ![gedswgrrgr](https://github.com/user-attachments/assets/6213a7d3-6b93-41a5-8832-f725c1da0766)
 
