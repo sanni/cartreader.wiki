@@ -4,7 +4,7 @@
 
 ### Supported cartridges   
 
-Here is the list of the currently [supported mappers](https://github.com/sanni/cartreader/blob/master/Cart_Reader/NES.ino#L28).
+Here is the list of the currently [supported mappers](https://github.com/sanni/cartreader/blob/master/Cart_Reader/NES.ino#L38).
 The mapper is the first number in each line. 
 To know what mapper a cartridge uses you can check this [database](http://nes.dnsabr.com/)
 
