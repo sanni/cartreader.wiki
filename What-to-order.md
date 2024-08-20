@@ -78,7 +78,7 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 - 3mm thick M2 brass inserts https://www.aliexpress.com/item/4000585933306.html     
      
 # Misc:   
-- N64 controller extension https://www.aliexpress.com/item/32828382501.html or connector https://www.aliexpress.com/item/32844070827.html     
+- N64 controller connector https://www.aliexpress.com/item/32844070827.html     
 - two slide switches https://www.aliexpress.com/item/4000218053209.html    
 - SD card (either FAT32 or exFAT formatted)     
 - one 3mm LED (through hole, max 20mA) https://www.aliexpress.com/item/1005003432647675.html   
