@@ -49,11 +49,11 @@ Background: The Cart Reader under-volts the Atmega2560 to 3.3V when dumping GBA/
 - one 1x36    
 - one 1x38    
 
-Here you can buy some of them: https://www.aliexpress.com/item/32869391616.html       
-For the rest you need to buy 1x40 2.54mm female headers and then cut them down to size: https://www.aliexpress.com/item/32724478308.html (this listing also includes the male headers for the CIC adapter)     
+Here you can buy some of them: https://www.aliexpress.com/item/4001198421663.html       
+For the rest you need to buy 1x40 2.54mm female headers and then cut them down to size: https://www.aliexpress.com/item/4000873858801.html (this listing also includes the male headers for the CIC adapter)     
      
 # Male pin headers:     
-- two 1x40 2.54mm 20mm long(total length) https://www.aliexpress.com/item/32911455899.html    
+- two 1x40 2.54mm 19mm long(total length) https://www.aliexpress.com/item/1005007079125109.html    
 - one 1x8 2.54mm 11mm long(= standard size, for CIC adapter PCB, included in the link for the 1x40 2.54mm female headers above) 
 
 # LCD connector (EXP1, EXP2 on PCB)   
@@ -84,7 +84,7 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 - one 3mm LED (through hole, max 20mA) https://www.aliexpress.com/item/1005003432647675.html   
 - one 1K Ohm resistor (through hole, metal film, 1/4W) for N64 Controller https://www.aliexpress.com/item/1005002670881002.html    
 - one 220 Ohm resistor (through hole, metal film, 1/4W) for the LED https://www.aliexpress.com/item/1005002670881002.html   
-- one 470uF capacitor (through hole, 10V or 16V) https://www.aliexpress.com/item/1005003504132808.html
+- one 470uF capacitor (through hole, 10V or 16V) https://www.aliexpress.com/item/1005006814611985.html
 - silicone rubber feet (8mm) https://www.aliexpress.com/item/32514500567.html     
 - one male-to-female dupont wire (length doesn't matter, instead of the dupont wire you can also use any other wire, it does not have to be detachable) https://www.aliexpress.com/item/4000812552635.html    
 
