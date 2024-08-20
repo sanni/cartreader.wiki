@@ -38,7 +38,7 @@ Background: The Cart Reader under-volts the Atmega2560 to 3.3V when dumping GBA/
 # Modules:    
 - Mega 2560 Pro [Aliexpress](https://www.aliexpress.com/w/wholesale-Mega-2560-Pro.html) [Amazon](https://www.amazon.com/s?k=mega+2560+pro) [Reichelt](https://www.reichelt.de/at/de/arduino-kompatibles-mega-2560-pro-board-ard-mega2560-pro-p299355.html?&nbc=1) [Pollin](https://www.pollin.de/p/microcontroller-mega-2560pro-811323)        
 - MKS MINI12864 V3 LCD https://www.aliexpress.com/item/1005002998072234.html     
-- SI5351 clock generator https://www.aliexpress.com/item/4000040035169.html (The clock generator is only needed for N64/SNES/NP/SV)
+- SI5351 clock generator https://www.aliexpress.com/item/1005005973846876.html or https://www.adafruit.com/product/2045 (the Adafruit one seem to always work, the ones from Aliexpress have been reported to make problems sometimes, the clock generator is only needed for N64/SNES/NP/SV)   
      
 # Female pin headers:     
 - two 1x3  
