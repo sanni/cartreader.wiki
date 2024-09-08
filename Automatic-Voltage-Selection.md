@@ -63,6 +63,9 @@ Because the identifiers of the components vary depending on if you are using the
   * R1: 560 Ohm Resistor
 
 The capacitors and resistor do not have a polarity/orientation. For the TPS2113, there is a dot in the corner of the box outline. This dot aligns with pin 1 of the IC. There is a similar dot embossed onto the IC, you may have to hold it at an angle to see it. It's important you align the dots correctly.
+![Capture d’écran 2024-09-08 à 19 23 11](https://github.com/user-attachments/assets/7f6e6ecd-c70e-420d-8b61-f577ad651b26)
+
+
 
 ## Soldering
 If you are installing the components on the main PCB, you should install the Vselect components before installing anything else on it. When you go to solder the other components around Vselect, you need to be mindful of how much heat you are putting into the board. Sometimes you can sink too much heat into the board when soldering on THT ("Through Hole Technology") components, and it may cause the SMT components to fall off. If you are concerned, you can place a piece of polyimide film tape (commonly referred to as "Kapton tape", [Kapton is a name-brand manufacturer of the tape]) over the components to help secure them in place.
