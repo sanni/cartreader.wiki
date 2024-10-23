@@ -1,3 +1,7 @@
+
+![SF_Memory_Cassette](https://github.com/user-attachments/assets/06d509df-e107-4d39-814f-d7ba2d311ae4)
+
+
 To read/write Nintendo Power SF Memory cartridges you need the Adafruit Clock Generator installed and have the configuration switches set like so:  
 
 ![](https://dl.dropboxusercontent.com/s/rj9rf0dcyzeespw/snes_jumper.jpg?dl=1)   
