@@ -1,6 +1,6 @@
 ## Video of flashing a SNES repro   
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/obNzqkJsqt8/0.jpg)](https://www.youtube.com/watch?v=obNzqkJsqt8)   
+[![SNES CARTRIDGE DUMPING](https://github.com/user-attachments/assets/b01de0f2-9f9f-4f7f-8ffe-22d558cc641d)](https://www.youtube.com/watch?v=obNzqkJsqt8)
 
 ## Switch Setup  
 
