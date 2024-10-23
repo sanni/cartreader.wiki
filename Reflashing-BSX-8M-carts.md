@@ -1,3 +1,6 @@
+
+![640px-Satellaview_with_Super_Famicom](https://github.com/user-attachments/assets/0a4a4f99-7009-4e09-8cd0-9dea3038bb6e)
+
 To write BS-X 8M cartridges you need the Adafruit Clock Generator installed.   
 Set the config switches as shown in this picture:  
 
