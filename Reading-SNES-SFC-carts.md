@@ -1,6 +1,9 @@
-### Video of dumping a SNES cartridge   
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SApt7RNwuzY/0.jpg)](https://www.youtube.com/watch?v=SApt7RNwuzY)   
+![snes cart](https://github.com/user-attachments/assets/b2495b34-2a01-4493-99f5-53802e2e19cd)
+![sfc cart](https://github.com/user-attachments/assets/2d5e3553-768a-4e53-af09-aa93e0398f05)
+
+### Video of dumping a SNES cartridge   
+[![SNES CARTRIDGE DUMPING](https://github.com/user-attachments/assets/50f485dd-c48e-4021-890e-6bd4b5ccec7e)](https://www.youtube.com/watch?v=SApt7RNwuzY)
 
 ### Setup   
 
