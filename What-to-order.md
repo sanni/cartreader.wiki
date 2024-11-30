@@ -11,8 +11,8 @@ Note: This list only contains links to part kits and not prebuilt cart readers. 
 
 # Parts list sourced from Aliexpress/JLCPCB   
 Expected parts price for one unit     
-[Picture of Aliexpress order](https://www.dropbox.com/s/63pptoy2fv9ahbl/aliexpress_order.png?dl=0) $94 incl. 19% Tax and Shipping      
-[Picture of JLCPCB order](https://www.dropbox.com/s/dft06rmy16fq73s/jlcpcb_order.jpg?dl=0) $22 for PCBs, $17 for 3d printed frame = $40 incl. 19% Tax and Shipping      
+[Picture of Aliexpress order](https://www.dropbox.com/s/63pptoy2fv9ahbl/aliexpress_order.png?dl=1) $94 incl. 19% Tax and Shipping      
+[Picture of JLCPCB order](https://www.dropbox.com/s/dft06rmy16fq73s/jlcpcb_order.jpg?dl=1) $22 for PCBs, $17 for 3d printed frame = $40 incl. 19% Tax and Shipping      
 **Total:** $134
 
 # Warning     
