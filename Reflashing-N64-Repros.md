@@ -13,6 +13,8 @@ The repro needs to be the same region as your console or else it won't boot.
 On the PCB there is a solder jumper marked with J1. If you bridge the middle(PIN3) and the lower(GND) pad together then the ultraCIC will be switched to PAL. But make absolutely sure that PIN3 is **not** connected to VCC(red in the picture) by default, if that's the case you need to cut its connection to VCC before you connect it to GND. Check with a multimeter after everything is done and make sure that VCC and GND are not shorted.    
 ![palswitch](https://github.com/sanni/cartreader/assets/19169494/642db5c9-8f40-4ae6-b86c-f5794fac5a23)
 
+Some newer repro cartridges lack the solder jumper found in older models. The most straightforward solution to address this issue is to reflash the ultraCIC chip with the UltraCIC III firmware, which can be found here: [UltraCIC III on GitHub](https://github.com/ManCloud/UltraCIC-III). This updated firmware automatically switches the region if the cartridge fails to boot, making it a convenient and reliable option.
+
 ### Reflashing the ultraCIC:    
 You can also re-flash the Attiny25 to a different CIC type using an Arduino Uno running [this sketch by Adafruit](https://github.com/adafruit/ArduinoISP).    
 Don't forget to connect Pin 9 of the Arduino Uno to Pin 2 of the ultraCIC to provide a clock signal. 
@@ -47,6 +49,19 @@ As an alternative you can also compile the switchable ultraCIC II [from its sour
 Next create a second *.bat file with this content to perform the flashing, once again you have to adjust COM6 to whatever COM port your Arduino got assigned and also change the filename according to your hex file:     
 `"C:\Program Files (x86)\Arduino\hardware\tools\avr\bin\avrdude.exe" -C "C:\Program Files (x86)\Arduino\hardware\tools\avr\etc\avrdude.conf" -c arduino -P COM6 -b 19200 -p t25 -U flash:w:ultracic.bin`     
 `pause`     
+
+### Changing the CIC Type of a ROM
+
+For certain games, the simplest way to ensure compatibility is to modify the CIC type of the ROM file to match the CIC type of the cartridge. However, it is important to note that not all games will function correctly with this method. For reference, you can check the compatibility of PAL games here, which in most cases is similar to NTSC compatibility.
+Steps to Change the CIC Type
+
+Begin by downloading the Open-MOTET utility from its GitHub repository: [Open-MOTET on GitHub](https://github.com/ariahiro64/open-motet). Once downloaded, compile the program following the instructions provided in the repository.
+
+After compiling Open-MOTET, you can use it to modify the CIC type of a ROM file with the following command:
+
+    ./cic input_game.z64 output_game_name [cic-type: e.g., 6102]
+
+Replace input_game.z64 with the path to your source ROM, output_game_name with the desired name of the modified ROM, and specify the target CIC type (e.g., 6102).
 
 ### Adding an eeprom chip:   
 If your repro only has a SRAM save chip you can salvage an eeprom chip out of a real N64 game and solder it into your repro like that:         
