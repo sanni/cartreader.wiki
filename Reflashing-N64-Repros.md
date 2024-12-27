@@ -52,7 +52,7 @@ Next create a second *.bat file with this content to perform the flashing, once 
 
 ### Changing the CIC Type of a ROM
 
-For certain games, the simplest way to ensure compatibility is to modify the CIC type of the ROM file to match the CIC type of the cartridge. However, it is important to note that not all games will function correctly with this method. For reference, you can check the compatibility of PAL games here, which in most cases is similar to NTSC compatibility.
+For certain games, the simplest way to ensure compatibility is to modify the CIC type of the ROM file to match the CIC type of the cartridge. However, it is important to note that not all games will function correctly with this method. For reference, you can check the compatibility of PAL games [here](https://github.com/StarHack/n64reflashing), which in most cases is similar to NTSC compatibility.
 Steps to Change the CIC Type
 
 Begin by downloading the Open-MOTET utility from its GitHub repository: [Open-MOTET on GitHub](https://github.com/ariahiro64/open-motet). Once downloaded, compile the program following the instructions provided in the repository.
