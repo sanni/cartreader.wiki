@@ -15,6 +15,9 @@ Expected parts price for one unit
 [Picture of JLCPCB order](https://www.dropbox.com/s/dft06rmy16fq73s/jlcpcb_order.jpg?dl=1) $22 for PCBs, $17 for 3d printed frame = $40 incl. 19% Tax and Shipping      
 **Total:** $134
 
+# Another parts list.  The sources change, but this is a list of parts, quantity, and location
+[PDF of worksheet](https://drive.google.com/file/d/1aRVhRejVZq-u3eFZhQLZJKLe_S9c8d1c/view?usp=sharing) 
+
 # Warning     
 There is a new Mega 2560 Pro PCB design that does not work with 3.3V anymore. The Cart Reader only turns on at the 5V switch setting. Therefore it is advised to buy a Mega Pro with the old PCB design.
       
