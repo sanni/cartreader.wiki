@@ -49,7 +49,9 @@ Cut trace connecting the two solder pads if present and remove any solder that b
 
 Solder wire:  
 ![exlorom](https://github.com/sanni/cartreader/assets/19169494/8a8f2656-2511-407a-8f6a-3e83666fb7e8)  
-Note: Solder jumper 22 must be closed if you want to flash all 8MB of the 29LV640.    
+Note: Solder jumper 22 must be closed if you want to flash all 8MB of the 29LV640.  
+<img width="295" alt="Capture d’écran 2025-03-06 à 11 02 22" src="https://github.com/user-attachments/assets/fed53821-265a-462d-a0ed-f73d53067950" />
+
   
 ## Translations       
 
