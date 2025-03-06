@@ -44,15 +44,22 @@ You can reflash some Chinese HiRom/LoRom/ExHiRom/ExLoRom repros that are build l
 
 ![](https://user-images.githubusercontent.com/38383423/117810950-4b9b3700-b260-11eb-86c4-dabf98eced7d.png) 
 
-Cut trace connecting the two solder pads if present and remove any solder that bridges both pads:   
+To enable Flash programming,
+Cut trace (red line on picture) connecting the two solder pads:
+
+![Capture d’écran 2025-03-06 à 13 32 37](https://github.com/user-attachments/assets/53fa2ea8-bf54-4b40-aaf3-97ac6ba70cb5)
 ![vsfadafdgsagega](https://github.com/user-attachments/assets/a5930752-efdc-4446-8479-1695fa5b233b)
+
+If present and remove any solder that bridges both pads:   
+<img width="195" alt="Capture d’écran 2025-03-06 à 13 12 11" src="https://github.com/user-attachments/assets/bdb7570d-45ad-47ea-b5b0-b6c2a00dca3c" />
+
 
 Solder wire:  
 ![exlorom](https://github.com/sanni/cartreader/assets/19169494/8a8f2656-2511-407a-8f6a-3e83666fb7e8)  
 Note: Solder jumper 22 must be closed if you want to flash all 8MB of the 29LV640.  
-<img width="295" alt="Capture d’écran 2025-03-06 à 11 02 22" src="https://github.com/user-attachments/assets/fed53821-265a-462d-a0ed-f73d53067950" />
+<img width="212" alt="Capture d’écran 2025-03-06 à 13 15 14" src="https://github.com/user-attachments/assets/064864d0-e97c-4814-adfe-e83d2101bd64" />
+<img width="295" alt="Capture d’écran 2025-03-06 à 11 02 22" src="https://github.com/user-attachments/assets/fed53821-265a-462d-a0ed-f73d53067950" />
 
-  
 ## Translations       
 
 If you have a translation made out of a SHVC-1J3M or SHVC-1A3M PCB and a 29F016, 29F032 or 29F033 flashrom you can easily reflash it without desoldering the flashrom. For example when there has been an update to the translation patch.      
