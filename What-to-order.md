@@ -7,13 +7,20 @@ The OSCR mostly uses off-the-shelf modules and a few custom designed PCBs. Here 
 - [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-complete-kit-diy) (A [PCB-only kit](https://store.starshade.dev/product/oscr-hw5-pcb-kit) is also available)
 - [DavisStoreMx](https://www.tindie.com/products/devdavisnunez/sanni-open-source-cartridge-reader-oscr-hw5-rev5/)
  
-Note: This list only contains links to part kits and not prebuilt cart readers. Its intention is to lower the barriers to entry for (first time) DIYers. The sellers are not vetted so always use caution and common sense when buying online, especially since this is a public wiki and everyone can add new links.   
+Note: This list only contains links to part kits and not prebuilt cart readers. Its intention is to lower the barriers to entry for (first time) DIYers. The sellers are not vetted so always use caution and common sense when buying online, especially since this is a public wiki and everyone can add new links.
 
 # Parts list sourced from Aliexpress/JLCPCB   
 Expected parts price for one unit     
 [Picture of Aliexpress order](https://www.dropbox.com/s/63pptoy2fv9ahbl/aliexpress_order.png?dl=1) $94 incl. 19% Tax and Shipping      
 [Picture of JLCPCB order](https://www.dropbox.com/s/dft06rmy16fq73s/jlcpcb_order.jpg?dl=1) $22 for PCBs, $17 for 3d printed frame = $40 incl. 19% Tax and Shipping      
 **Total:** $134
+
+> [!IMPORTANT]
+> If you live in the USA and are ordering parts from China, the unpredictability of the tariff situation could result in you paying far more in fees than the total cost of the parts you are ordering. In some cases, this can be by an order of magnitude or more (a $1 part could end up costing you $40 in fees in some circumstances).
+>
+> Because this is an evolving issue, it is not reasonable to keep this page up-to-date with accurate advice on purchasing parts from China, especially since the situation could change at any time and retroactively affect orders that are still in transit.
+> 
+> Personally, I think the best thing to do for those based in the US is to try to wait out this tariff situation. If you can't wait and must order now for some reason, then purchasing from a US-based seller that has kits or pre-builts _**in stock**_ is probably the best move. -[Remy](https://github.com/Ancyker)
 
 # Another parts list.  The sources change, but this is a list of parts, quantity, and location
 [PDF of worksheet](https://drive.google.com/file/d/1aRVhRejVZq-u3eFZhQLZJKLe_S9c8d1c/view?usp=sharing) 
