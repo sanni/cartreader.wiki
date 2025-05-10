@@ -88,6 +88,10 @@ It might be that the current portable release is behind the active development t
 To update to the latest Github code you can download and extract the current portable release [VXX.X_Portable.zip](https://github.com/sanni/cartreader/releases) and [the latest development tree](https://github.com/sanni/cartreader/archive/refs/heads/master.zip) and then copy all the *.ino files from cartreader-master.zip\cartreader-master\Cart_Reader\ to VXX.X_Portable\Arduino IDE Portable\portable\sketchbook\Cart_Reader\. Then follow the [update guide](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino#to-upload-the-firmware-to-the-cart-reader-please-follow-these-steps).   
 If you're on Windows 10 or 11 instead of manually downloading and copying the files you can also use the included UPDATE.bat.  
 
+## Black Screen (after updating)   
+If your OSCR worked fine but stopped working after flashing the latest firmware, changes are high that you have enabled too many modules.
+Try with just the defaults to see if this fixes the issue.    
+
 ## Black Screen (Mega2560 Pro receives power)
 If you just get a black screen after turning the OSCR on but the Mega Pro LEDs do light up indicating it does have power then you can change the output to [Serial Monitor](https://github.com/sanni/cartreader/wiki/Serial-Monitor) to get some additional information.    
 
