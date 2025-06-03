@@ -4,7 +4,7 @@ The OSCR mostly uses off-the-shelf modules and a few custom designed PCBs. Here 
 
 # List of sellers offering DIY part kits    
 - [Bonzo's Retro Shop](https://bonzosretro.shop/products/sanni-cart-reader-v5)    
-- [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-complete-kit-diy) (A [PCB-only kit](https://store.starshade.dev/product/oscr-hw5-pcb-kit) is also available)
+- [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-complete-kit-diy)
 - [DavisStoreMx](https://www.tindie.com/products/devdavisnunez/sanni-open-source-cartridge-reader-oscr-hw5-rev5/)
  
 Note: This list only contains links to part kits and not prebuilt cart readers. Its intention is to lower the barriers to entry for (first time) DIYers. The sellers are not vetted so always use caution and common sense when buying online, especially since this is a public wiki and everyone can add new links.
@@ -30,7 +30,7 @@ There is a new Mega 2560 Pro PCB design that does not work with 3.3V anymore. Th
       
 ![image](https://dl.dropboxusercontent.com/s/k553fda1etez7jh/goodvsbad.jpg?dl=1)   
 
-Specifically you are searching for an Mega 2560 Pro that looks like this:   
+Specifically you are searching for a Mega 2560 Pro that looks like this:   
 
 ![mega2560](https://user-images.githubusercontent.com/19169494/233834795-fcce813f-6512-4e54-9070-06cbb5aabd6b.jpg)
 
@@ -39,17 +39,20 @@ Background: The Cart Reader under-volts the Atmega2560 to 3.3V when dumping GBA/
 # PCBs:    
 - Download [main_pcb_hw5_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/main_pcb_hw5_gerber.zip) and either the [six_slot_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/six_slot_adapter/six_slot_adapter_gerber.zip) for the 7-slot build or [any single adapter PCB](https://github.com/sanni/cartreader/tree/master/hardware) for the 2-slot build like the [n64_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/n64_adapter/n64_adapter_gerber.zip) and upload them to a [PCB maker](https://github.com/sanni/cartreader/wiki/How-to-order-a-PCB)
 - You don't have to change any of the settings but you can select a color you like.   
-- If you want to dump SNES SA1 carts you will also need the [PIC_adapter PCB](https://github.com/sanni/cartreader/wiki/What-to-order#snescic-optional-for-dumping-snes-carts-with-sa1-chip)     
+- If you want to dump SNES SA1 carts you will also need the [PIC_adapter PCB](https://github.com/sanni/cartreader/wiki/What-to-order#snescic-optional-for-dumping-snes-carts-with-sa1-chip)
 
-# 3D print:     
+For those in the USA, you can order a PCB kit from [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-pcb-kit) which contains all 3 PCBs.
+
+# 3D print:
 - Either print the more simple [Main PCB stand](https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/Main%20PCB%20Stand%20-%20Right%20N64%20Adapter.stl) or this [Fully Enclosed Shell](https://www.printables.com/model/409926-kytor-industries-fully-enclosed-open-source-cartri)    
 (use FDM printer with PLA, SLA resin doesn't work that good with the heat-set inserts)    
 
 # Modules:    
 - Mega 2560 Pro [Aliexpress](https://www.aliexpress.com/w/wholesale-Mega-2560-Pro.html) [Amazon](https://www.amazon.com/s?k=mega+2560+pro) [Reichelt](https://www.reichelt.de/at/de/arduino-kompatibles-mega-2560-pro-board-ard-mega2560-pro-p299355.html?&nbc=1)            
 - MKS MINI12864 V3 LCD https://www.aliexpress.com/item/1005002998072234.html     
-- SI5351 clock generator https://www.aliexpress.com/item/1005005973846876.html or https://www.adafruit.com/product/2045 (the Adafruit one seem to always work, the ones from Aliexpress have been reported to make problems sometimes, the clock generator is only needed for N64/SNES/NP/SV)   
-     
+- SI5351 clock generator https://www.aliexpress.com/item/1005005973846876.html or https://www.adafruit.com/product/2045 (the Adafruit one seem to always work, the ones from Aliexpress have been reported to make problems sometimes, the clock generator is only needed for N64/SNES/NP/SV)
+  - Instead, you could order the RTC + Clock Generator combo module. It combines the features of the clock generator with a real-time clock and is available from [StarshadeRETRO](https://store.starshade.dev/product/rtc-clkgen-module) (USA) and [Save the Hero Builders](https://savethehero.builders/products/rtc-real-time-clock-generator) (Japan). It installs in place of the standard clock generator.
+
 # Female pin headers:     
 - two 1x3  
 - one 1x7    
@@ -70,14 +73,16 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 - two 2x5 2.54mm IDC male box header https://www.aliexpress.com/item/1005001400147026.html   
 - two 2x5 2.54mm IDC female ribbon connectors https://www.aliexpress.com/item/32852909764.html   
      
-# Cartridge slots:     
-- 50 pin 2.5mm N64 slot https://www.aliexpress.com/item/1005004032161155.html (Attention: some sellers send 2.54mm instead)   
-- 62 pin 2.5mm SNES slot https://www.aliexpress.com/item/1005004030923724.html    
-- GB/GBC/GBA slot https://www.aliexpress.com/item/4000290191316.html     
-- 72 pin 2.5mm NES slot https://www.aliexpress.com/item/32865905959.html (questionable quality with too much grip)    
-- 64 pin 2.54mm Mega Drive slot https://www.aliexpress.com/item/1005001884522039.html (2x32 straight)     
-- 60 pin 2.54mm Famicom slot https://www.aliexpress.com/item/1005006078614272.html (2x30 straight)     
-- 50 pin 2.54mm Master System slot https://www.aliexpress.com/item/1005006078614272.html (2x25 straight)     
+# Cartridge slots:
+- 50 pin 2.5mm N64 slot https://www.aliexpress.com/item/1005004032161155.html (Attention: some sellers send 2.54mm instead)
+- 62 pin 2.5mm SNES slot https://www.aliexpress.com/item/1005004030923724.html
+- GB/GBC/GBA slot https://www.aliexpress.com/item/4000290191316.html
+- 72 pin 2.5mm NES slot https://www.aliexpress.com/item/32865905959.html (questionable quality with too much grip)
+- 64 pin 2.54mm Mega Drive slot https://www.aliexpress.com/item/1005001884522039.html (2x32 straight)
+- 60 pin 2.54mm Famicom slot https://www.aliexpress.com/item/1005006078614272.html (2x30 straight)
+- 50 pin 2.54mm Master System slot https://www.aliexpress.com/item/1005006078614272.html (2x25 straight)
+
+For those in the USA, you can order a slot kit from [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-cic-smt) which contains all of the needed slots.
 
 # Screws:  
 - 18mm or 19mm long M2 female-female spacers, 3mm in diameter https://www.aliexpress.com/item/4001271908929.html     
@@ -102,13 +107,21 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 - [PIC_adapter_gerber.zip](https://github.com/sanni/cartreader/blob/master/hardware/cic_adapter/PIC_adapter_gerber.zip) PCB (just upload the zip to jlcpcb.com)
 - MICROCHIP PIC12F629-I/P flashed with [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/tree/develop/cic) https://www.buyicnow.com/it.php?i=114 (DIP version, easier to solder, order [EEprom programming service](https://www.buyicnow.com/ser.php?i=2) too and send them the hex file via eMail so they can flash it for you) https://www.aliexpress.us/item/3256804860792483.html 
 - 100nF ceramic capacitor (through hole, 5mm hole spacing, 50V) https://www.aliexpress.com/item/1005003480051494.html   
-- PIC programmer (optional, if you don't order from buyicnow with the programming service, see [here](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) for details)    
+- PIC programmer (optional, if you don't order from buyicnow with the programming service, see [here](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) for details)
+
+For those in the USA, you can order a pre-built and pre-programmed CIC module from [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-cic-smt) which has already been tested on an OSCR against an SA1 cartridge.
 
 # RTC: Real-Time Clock (Optional)
 If you want the modified/created times on the SD card to be the real times you'll need to install the RTC. See the full write-up on [[Real‐Time Clock]] for more details.
 
+You can order the RTC + Clock Generator combo module to add RTC to any OSCR build with the ClockGen header. It is available from [StarshadeRETRO](https://store.starshade.dev/product/rtc-clkgen-module) (USA) and [Save the Hero Builders](https://savethehero.builders/products/rtc-real-time-clock-generator) (Japan).
+
+You can also purchase a [PCB Kit from StarshadeRETRO](https://store.starshade.dev/product/oscr-and-accessories/oscr-hardware/oscr-hw5-pcb-kit) and select to have the components preassembled on it.
+
 # Vselect: Automatic Voltage Selection (Optional)
 Allow the firmware to change the voltage for you. See the full write-up on [[Automatic Voltage Selection]] for more details.
+
+For those in the USA, you can order a pre-built Vselect module from [StarshadeRETRO](https://store.starshade.dev/product/oscr-and-accessories/oscr-accessories/oscr-hw5-vselect). The module can be used for new HW5 builds or older ones without the option. You can also purchase a [PCB Kit from StarshadeRETRO](https://store.starshade.dev/product/oscr-and-accessories/oscr-hardware/oscr-hw5-pcb-kit) and select to have the components preassembled on it.
 
 # Power Bank (optional):   
 To use the Cart Reader on the go you can connect it to a power bank. But it is important that the power banks supports low current devices without shutting off. 
