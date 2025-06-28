@@ -50,7 +50,7 @@ Cut trace (red line on picture) connecting the two solder pads:
 ![Capture d’écran 2025-03-06 à 13 32 37](https://github.com/user-attachments/assets/53fa2ea8-bf54-4b40-aaf3-97ac6ba70cb5)
 ![vsfadafdgsagega](https://github.com/user-attachments/assets/a5930752-efdc-4446-8479-1695fa5b233b)
 
-If present and remove any solder that bridges both pads:   
+If present then remove any solder that bridges both pads:   
 <img width="195" alt="Capture d’écran 2025-03-06 à 13 12 11" src="https://github.com/user-attachments/assets/bdb7570d-45ad-47ea-b5b0-b6c2a00dca3c" />
 
 
