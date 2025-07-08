@@ -9,7 +9,7 @@ Apply the following switch settings:
    
 
 ### Important: For reading EEPROM saves you will need to have the Adafruit Clock Generator installed.
-(Reading/writing Eeprom might not work with repros)  
+(Reading/writing Eeprom might not work with repros, calibrating the clock generator helps a lot with repros)  
 
 Furthermore the n64.txt database file needs to be in the root of the SD card.     
 Insert the N64 cartridge into the N64 slot and power on the cart reader.    
