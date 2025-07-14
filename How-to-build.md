@@ -19,7 +19,7 @@ Before you start with the build you should make sure you have everything set-up 
 #### Info: Once you removed the SMD fuse from the Arduino it will no longer turn on on its own and from there on will need the main PCB to receive power. So it's best to flash it at least once before you de-solder the fuse.     
 
 ## 2) LCD module    
-#### Attention: It's important that you use exactly this brand of LCD module since there are many similar looking modules from other brands that are however build differently.      
+#### Attention: It's important that you use exactly this brand of LCD module since there are many similar looking modules from other brands that are however built differently.      
 
 ![image](https://dl.dropboxusercontent.com/s/xrjx177lymfmgjc/modules%20%286%29.jpg?dl=1)   
 
