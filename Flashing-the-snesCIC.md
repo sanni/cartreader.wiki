@@ -1,10 +1,10 @@
-The PIC12F629 needs to be flashed with the [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/tree/develop/cic) before soldering it to the [PIC_adapter](https://github.com/sanni/cartreader/tree/master/hardware/cic_adapter) PCB if you want to dump SA1 SNES games. The PIC_adapter PCB has footprints for both the SMD and DIP version.       
+The PIC12F629 needs to be flashed with the [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/tree/master/cic) before soldering it to the [PIC_adapter](https://github.com/sanni/cartreader/tree/master/hardware/cic_adapter) PCB if you want to dump SA1 SNES games. The PIC_adapter PCB has footprints for both the SMD and DIP version.       
 
 ![image](https://raw.githubusercontent.com/sanni/cartreader/master/hardware/cic_adapter/PIC_adapter.jpg)     
 (If the PIC12F629 is out of stock there is an alternative footprint for the PIC16F630 that needs to be flashed with the [supercic-lock_p16F630.hex](https://sd2snes.de/blog/cool-stuff/supercic))     
 
 ### Either buy a preprogrammed PIC     
-The easiest way would be to buy the [PIC12F629](http://www.buyicnow.com/it.php?i=114) and the [EEprom programming service](https://www.buyicnow.com/ser.php?i=2) from buyicnow and send them the [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/tree/develop/cic) file via email to buyicnow@gmail.com and ask them to flash the chip for you.    
+The easiest way would be to buy the [PIC12F629](http://www.buyicnow.com/it.php?i=114) and the [EEprom programming service](https://www.buyicnow.com/ser.php?i=2) from buyicnow and send them the [snescic-lock-resync.hex](https://github.com/mrehkopf/sd2snes/tree/master/cic) file via email to buyicnow@gmail.com and ask them to flash the chip for you.    
 
 ### Or programm it yourself with a PIC programmer      
 - PIC12F629 DIP(PIC_adapter PCB for six-slot-adapter): https://www.ebay.com/itm/373757494608 
