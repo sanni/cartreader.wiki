@@ -121,6 +121,9 @@ The N64 cartridges need a slot with 2.5mm spacing, sadly ever since the beginnin
 ## N64 eeprom saves not dumping   
 The eeprom dumping code does currently not work with repro carts and even with original carts it seems to depend on the Clock Generator, some work some don't.   
 
+## SD card error    
+The IDC cables that come with the LCD module are pretty long, so long that they can cause voltage drops and/or signal errors. If you have a weird error like an SD card error with only one of the voltages try another pair of IDC cables or shorten the included ones.    
+
 ## Schematics
 
 Main PCB: https://github.com/sanni/cartreader/blob/master/hardware/main_pcb_hw5/main_pcb_hw5_schematic.pdf    
