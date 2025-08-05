@@ -19,7 +19,7 @@ Supported cartridge types are the DIY [MBC5 Cart following the design by Reiner 
 
 Also supported are the HDR MBC30: https://github.com/HDR/MBC30-Flashcart    
 And HDR GameBoy Cam: https://github.com/HDR/Gameboy-Camera-Flashcart    
-And some DIY carts with 39SF010/20/40 flashrom
+And some DIY carts with 39SF010/20/40 flashrom like Orange FM.
 
 #### GB CFI Repro: 
 This option is for newer flashroms that support the common flash memory interface protocol like 29F160.    
