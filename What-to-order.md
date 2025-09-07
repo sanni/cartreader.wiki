@@ -73,16 +73,23 @@ For the rest you need to buy 1x40 2.54mm female headers and then cut them down t
 - two 2x5 2.54mm IDC male box header https://www.aliexpress.com/item/1005001400147026.html   
 - two 2x5 2.54mm IDC female ribbon connectors https://www.aliexpress.com/item/32852909764.html   
      
-# Cartridge slots:
-- 50 pin 2.5mm N64 slot https://www.aliexpress.com/item/1005004032161155.html (Attention: some sellers send 2.54mm instead)
-- 62 pin 2.5mm SNES slot https://www.aliexpress.com/item/1005004030923724.html
-- GB/GBC/GBA slot https://www.aliexpress.com/item/4000290191316.html
-- 72 pin 2.5mm NES slot https://www.aliexpress.com/item/32865905959.html (questionable quality with too much grip)
-- 64 pin 2.54mm Mega Drive slot https://www.aliexpress.com/item/1005001884522039.html (2x32 straight)
-- 60 pin 2.54mm Famicom slot https://www.aliexpress.com/item/1005006078614272.html (2x30 straight)
-- 50 pin 2.54mm Master System slot https://www.aliexpress.com/item/1005006078614272.html (2x25 straight)
+# Cartridge Slots
+| Pitch  | Pins | System(s)          | Links
+| :----: | :--: | ------------------ | -----
+|  2.5mm | 72   | NES                | [Aliexpress](https://www.aliexpress.com/item/32865905959.html)<br>[Aliexpress (USA)](https://www.aliexpress.us/item/3256805742761585.html)
+| 2.54mm | 60   | Famicom            | [Aliexpress](https://www.aliexpress.com/item/1005006078614272.html) (2x30, straight)<br>[Aliexpress (USA)](https://www.aliexpress.us/item/3256805938277896.html?pdp_ext_f=%7B%22sku_id%22:%2212000035863753413%22%7D)<br>[DigiKey](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/5530843-7/770546)
+|  2.5mm | 62   | SNES/SFC           | [Aliexpress](https://www.aliexpress.com/item/1005004030923724.html)<br>[Aliexpress (USA)](https://www.aliexpress.us/item/3256805938277896.html?pdp_ext_f=%7B%22sku_id%22:%2212000035863753416%22%7D)
+|  2.5mm | 50   | N64                | [Aliexpress](https://www.aliexpress.com/item/1005004032161155.html)<br>[Aliexpress (USA)](https://www.aliexpress.us/item/3256805938277896.html?pdp_ext_f=%7B%22sku_id%22:%2212000035863753412%22%7D)
+| 2.54mm | 64   | Mega Drive/Genesis | [Aliexpress](https://www.aliexpress.com/item/1005001884522039.html) (2x32, straight)<br>[Aliexpress (USA)](https://www.aliexpress.us/item/3256805938277896.html?pdp_ext_f=%7B%22sku_id%22:%2212000035863753414%22%7D)<br>[DigiKey](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/1761469-1/2688514)
+| 2.54mm | 50   | Master System      | [Aliexpress](https://www.aliexpress.com/item/1005006078614272.html) (2x25, straight)<br>[Aliexpress (USA)](https://www.aliexpress.us/item/3256805892299520.html?pdp_ext_f=%7B%22sku_id%22:%2212000035632059833%22%7D)<br>[DigiKey](https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/5530843-5/770544)
+|  1.5mm | 32   | GB(C)/GBA          | [Aliexpress](https://www.aliexpress.com/item/4000290191316.html)<br>[Aliexpress (USA)](https://www.aliexpress.us/item/3256806171638046.html)
 
-For those in the USA, you can order a slot kit from [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-cic-smt) which contains all of the needed slots.
+For those in the USA, you can order a slot kit from [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-slot-kit), which contains all of the needed slots.
+
+> [!IMPORTANT]
+> When ordering the N64 slot, be aware that some sellers on Aliexpress may send you a slot with a 2.54mm pitch. This can cause shorting of cartridge pins when attempting to dump N64 cartridges.
+> 
+> For the NES slots, note that the slots are of questionable quality with too much grip.
 
 # Screws:  
 - 18mm or 19mm long M2 female-female spacers, 3mm in diameter https://www.aliexpress.com/item/4001271908929.html     
@@ -92,7 +99,7 @@ For those in the USA, you can order a slot kit from [StarshadeRETRO](https://sto
 - 1mm thick M2 plastic washers https://www.aliexpress.com/item/33021883302.html     
 - 3mm thick M2 brass inserts https://www.aliexpress.com/item/4000585933306.html     
      
-# Misc:   
+# Misc:
 - N64 controller connector https://www.aliexpress.com/item/32844070827.html     
 - two slide switches https://www.aliexpress.com/item/4000218053209.html    
 - SD card (either FAT32 or exFAT formatted)     
@@ -109,10 +116,10 @@ For those in the USA, you can order a slot kit from [StarshadeRETRO](https://sto
 - 100nF ceramic capacitor (through hole, 5mm hole spacing, 50V) https://www.aliexpress.com/item/1005003480051494.html   
 - PIC programmer (optional, if you don't order from buyicnow with the programming service, see [here](https://github.com/sanni/cartreader/wiki/Flashing-the-snesCIC) for details)
 
-For those in the USA, you can order a pre-built and pre-programmed CIC module from [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-cic-smt) which has already been tested on an OSCR against an SA1 cartridge.
+For those in the USA, you can order a pre-built and pre-programmed CIC module from [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-cic-smt), which has already been tested on an OSCR against an SA1 cartridge.
 
 # RTC: Real-Time Clock (Optional)
-If you want the modified/created times on the SD card to be the real times you'll need to install the RTC. See the full write-up on [[Real‐Time Clock]] for more details.
+If you want the modified/created times on the SD card to be the real times, you'll need to install the RTC. See the full write-up on [[Real‐Time Clock]] for more details.
 
 You can order the RTC + Clock Generator combo module to add RTC to any OSCR build with the ClockGen header. It is available from [StarshadeRETRO](https://store.starshade.dev/product/rtc-clkgen-module) (USA) and [Save the Hero Builders](https://savethehero.builders/products/rtc-real-time-clock-generator) (Japan).
 
