@@ -10,9 +10,23 @@ Currently, the Firmware Updater cannot be used to flash a new Arduino for the fi
 The Cart Reader's firmware is released as source code and needs to be compiled before flashing. This method allows you to easily modify the firmware and hopefully sparks your interest in contributing to this project. 🔧🔨😊     
 Both compiling and flashing can be done with the **Arduino IDE**. You can either use the [Portable Release](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino#portable-release) or the [official Arduino IDE installer](https://github.com/sanni/cartreader/wiki/How-to-flash-the-Arduino#official-arduino-ide-installer).
 
-## Portable Release: 
+## Portable Release with oscr_tool (Windows 10/11):
 
-Each Cart Reader release comes with a pre-configured and tested portable Arduino IDE tailored for that specific release which includes the Cart_Reader.ino sketch as well as all the needed Arduino libraries and SD database files and does not interfere with any previous Arduino installation.    
+- Download the latest V#.#_Portable.zip or .7z from the [Releases](https://github.com/sanni/cartreader/releases) tab and extract it. 
+- Put the OSCR's SD card into your PC
+- Connect the OSCR to your PC, set the voltage switch to 5V and switch the OSCR on
+- Double click on launch_oscr_tool.bat and wait for the GUI to open
+- In OSCR tool make sure the correct COM port is selected
+- Click Backup button to make a copy of your current OSCR firmware
+- In the Hardware Config table select your HW version e.g. HW5 and if needed adjust the other options according to your OSCR's hardware configuration
+- Enable/disable all needed options and/or modules (if you enable more than one additional console you probably have to disable one of the default console modules)
+- Press Apply Changes button
+- In Arduino IDE click Sketch -> Upload and wait for it to complete
+- Back in OSCR tool click Copy to SD button to update the databases on the SD card
+
+![oscr_tool](https://github.com/user-attachments/assets/15cb9c9a-acc5-44a7-802b-1f618fe3bf72)
+
+## Portable Release (all Windows): 
 
 ### To upload the firmware to the Cart Reader please follow these steps:    
 **0)** Plug your Open Source Cartridge Reader into a USB port of your PC. The 3V/5V switch needs to be set to 5V and the ON/OFF switch needs to be set to ON.    
@@ -67,23 +81,6 @@ You can tell if you have the clock generator installed by comparing your OSCR wi
 ![image](https://dl.dropboxusercontent.com/s/snc9gcm181xle6q/portableardu6.jpg?dl=1)  
 
 **10)** Also don't forget to update the SD database files like described [here](https://github.com/sanni/cartreader/wiki/Preparing-the-SD-card)     
-
-## Updating in-between portable releases:   
-The latest portable release will always be some commits behind the current development code in the master branch. If you want to use the latest fixes/features you can update the portable release by either launching the included UPDATE.bat (Windows 10/11 only) or by [downloading and extracting the current master branch](https://github.com/sanni/cartreader/archive/refs/heads/master.zip) into the portable release overwriting the old files.
-
-Copy the Cart_Reader folder from:
-```` 
-cartreader-master.zip\cartreader-master\
-```` 
-to:
-```` 
-VX.X_Portable\Arduino IDE\portable\sketchbook\
-```` 
-And then copy the files from:
-```` 
-cartreader-master.zip\cartreader-master\sd\
-```` 
-to your SD card like described [here](https://github.com/sanni/cartreader/wiki/Preparing-the-SD-card).
 
 ## Official Arduino IDE Installer: 
 
