@@ -1,7 +1,7 @@
 ## Slow SD access
 Please use an exFAT formatted SD card if you have many files on your SD card and the initial SD access takes more than one or two seconds.
 
-Example: When dumping a SMS cartridge the transition from this screen to the next screen should take 2 second not 15 seconds.
+Example: When dumping a SMS cartridge the transition from this screen to the next screen should take ~2 seconds not 15 seconds.
 ````
 SMS Header:
  
