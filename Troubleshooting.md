@@ -10,7 +10,7 @@ Name: TMR SEGA
 
 Press Button...
 ````
-(2 second pause)
+(2 second pause after pressing the button)
 ````
 Saving to SMS/ROM/TMR SEGA/740/...
 ROM Size: 128KB
