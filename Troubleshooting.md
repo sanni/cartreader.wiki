@@ -134,7 +134,7 @@ If you then also get an SD error over Serial you need to check the SPI pins D50-
 ![984944](https://user-images.githubusercontent.com/19169494/224292109-a7833ac2-7c29-4a3e-8cdc-83fb94f0ac8c.jpg)
 
 ## Black Screen (Mega2560 Pro does not receive power)  
-If the status LED on main PCB lights up but the display stays dark and the LEDs on the Mega Pro 2560 also don't light up then you might have forgotten to solder the J1 jumper on the back of the main PCB.   
+If the status LED on main PCB lights up but the display stays dark and the LEDs on the Mega Pro 2560 also don't light up then you might have forgotten to solder the J1 jumper on the back of the main PCB. Note: Only relevant on the initial HW4/5 PCB layout, newer version do not have this jumper.     
  
 ![68747470733a2f2f646c2e64726f70626f7875736572636f6e74656e742e636f6d2f732f6c66783367676f6270356d7a6966622f7772686761656768616765686167656167652e6a70673f646c3d31](https://github.com/sanni/cartreader/assets/19169494/0e6539af-eaaf-4d6f-81ff-d216edb564f8)
 
