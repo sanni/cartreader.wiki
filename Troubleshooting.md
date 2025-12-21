@@ -1,3 +1,23 @@
+## Slow SD access
+Please use an exFAT formatted SD card if you have many files on your SD card and the initial SD access takes more than one or two seconds.
+
+Example: When dumping a SMS cartridge the transition from this screen to the next screen should take 2 second not 15 seconds.
+````
+SMS Header:
+ 
+Name: TMR SEGA
+128KB
+
+Press Button...
+````
+(2 second pause)
+````
+Saving to SMS/ROM/TMR SEGA/740/...
+ROM Size: 128KB
+[*              
+
+````
+
 ## Black Screen after updating 
 If your OSCR worked fine but stopped working after flashing the latest firmware, changes are high that you have enabled too many modules.
 Try with just the defaults to see if this fixes the issue.    
@@ -6,6 +26,7 @@ You can see the used space in the compile log in the Arduino IDE:
 Sketch uses 241652 bytes (95%) of program storage space. Maximum is 253952 bytes.
 Global variables use 5582 bytes (68%) of dynamic memory, leaving 2610 bytes for local variables. Maximum is 8192 bytes.
 ````
+95% program storage space seems to be fine 97% is not.
 
 ## When is a ROM bad?
 
