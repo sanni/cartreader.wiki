@@ -19,7 +19,7 @@ ROM Size: 128KB
 ````
 
 ## Black Screen after updating 
-If your OSCR worked fine but stopped working after flashing the latest firmware, changes are high that you have enabled too many modules.
+If your OSCR worked fine but stopped working after flashing the latest firmware, chances are high that you have enabled too many modules.
 Try with just the defaults to see if this fixes the issue.    
 You can see the used space in the compile log in the Arduino IDE:
 ````
