@@ -3,12 +3,8 @@ The OSCR mostly uses off-the-shelf modules and a few custom designed PCBs. Here 
 ![image](https://dl.dropboxusercontent.com/s/prw0tqas7rm1spf/hw5_options.jpg?dl=1)   
 
 # List of sellers offering DIY part kits    
-- [Bonzo's Retro Shop](https://bonzosretro.shop/products/sanni-cart-reader-v5)    
 - [StarshadeRETRO](https://store.starshade.dev/product/oscr-hw5-complete-kit-diy)
-- [DavisStoreMx](https://www.tindie.com/products/devdavisnunez/sanni-open-source-cartridge-reader-oscr-hw5-rev5/)
  
-Note: This list only contains links to part kits and not prebuilt cart readers. Its intention is to lower the barriers to entry for (first time) DIYers. The sellers are not vetted so always use caution and common sense when buying online, especially since this is a public wiki and everyone can add new links.
-
 # Parts list sourced from Aliexpress/JLCPCB   
 Expected parts price for one unit     
 [Picture of Aliexpress order](https://www.dropbox.com/s/63pptoy2fv9ahbl/aliexpress_order.png?dl=1) $94 incl. 19% Tax and Shipping      
